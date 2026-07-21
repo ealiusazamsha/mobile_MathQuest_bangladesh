@@ -1,0 +1,101 @@
+{
+  "contentVersion": "2026.1.1",
+  "chapterId": "chapter_07",
+  "lessons": [
+    {
+      "id": "lesson_07_01",
+      "sequence": 1,
+      "skillIds": ["FAC.MULTIPLES"],
+      "title": { "en": "The Multiple Hammer", "bn": "গুণিতকের হাতুড়ি" },
+      "story": {
+        "en": "In Factor Forge, the multiple hammer strikes equal jumps: 3, 6, 9, 12… Spot which number lands on a multiple.",
+        "bn": "উৎপাদক কারখানায় গুণিতকের হাতুড়ি সমান লাফ দেয়: ৩, ৬, ৯, ১২… কোন সংখ্যা গুণিতকে পড়ে তা চিনে নাও।"
+      },
+      "concept": {
+        "en": "A multiple of n is n × 1, n × 2, n × 3, and so on. It divides by n with no remainder.",
+        "bn": "n-এর গুণিতক হলো n × ১, n × ২, n × ৩ ইত্যাদি। এটি n দিয়ে নিঃশেষে ভাগ যায়।"
+      },
+      "activityType": "choose_answer",
+      "generatorId": "FAC.MULTIPLES",
+      "guidedCount": 2,
+      "practiceCount": 5,
+      "masteryCount": 4
+    },
+    {
+      "id": "lesson_07_02",
+      "sequence": 2,
+      "skillIds": ["FAC.FACTORS"],
+      "title": { "en": "Breaking into Factors", "bn": "উৎপাদকে ভাঙা" },
+      "story": {
+        "en": "The forge splits numbers into factors — pieces that multiply back to the original metal bar.",
+        "bn": "কারখানা সংখ্যাকে উৎপাদকে ভাঙে — যে টুকরোগুলো গুণ করলে আবার আসল দণ্ড পাওয়া যায়।"
+      },
+      "concept": {
+        "en": "A factor of n divides n exactly. For 12, the factors are 1, 2, 3, 4, 6 and 12.",
+        "bn": "n-এর উৎপাদক n-কে নিঃশেষে ভাগ করে। ১২-এর উৎপাদক: ১, ২, ৩, ৪, ৬ ও ১২।"
+      },
+      "activityType": "choose_answer",
+      "generatorId": "FAC.FACTORS",
+      "guidedCount": 2,
+      "practiceCount": 5,
+      "masteryCount": 4
+    },
+    {
+      "id": "lesson_07_03",
+      "sequence": 3,
+      "skillIds": ["FAC.FACTOR_PAIRS"],
+      "title": { "en": "Factor Pair Tongs", "bn": "উৎপাদক জোড়ার চিমটা" },
+      "story": {
+        "en": "Every bar is held by a pair of tongs: two factors whose product is the number. Find the missing partner.",
+        "bn": "প্রতিটি দণ্ড এক জোড়া চিমটায় ধরা থাকে: দুটি উৎপাদক যাদের গুণফল সেই সংখ্যা। অনুপস্থিত সঙ্গী খুঁজে নাও।"
+      },
+      "concept": {
+        "en": "Factor pairs of n are (a, b) with a × b = n. If one factor is known, divide to find the other.",
+        "bn": "n-এর উৎপাদক জোড়া (a, b) যেখানে a × b = n। একটি জানা থাকলে ভাগ করে অন্যটি পাওয়া যায়।"
+      },
+      "activityType": "numeric_entry",
+      "generatorId": "FAC.FACTOR_PAIRS",
+      "guidedCount": 2,
+      "practiceCount": 5,
+      "masteryCount": 4
+    },
+    {
+      "id": "lesson_07_04",
+      "sequence": 4,
+      "skillIds": ["FAC.COMMON"],
+      "title": { "en": "Shared Fire — Common Factors & Multiples", "bn": "শেয়ার করা আগুন — সাধারণ উৎপাদক ও গুণিতক" },
+      "story": {
+        "en": "Two furnaces share some heat: common factors and common multiples. Spot the number that belongs to both.",
+        "bn": "দুটি চুল্লি কিছু তাপ ভাগ করে নেয়: সাধারণ উৎপাদক ও সাধারণ গুণিতক। দুটিতেই থাকা সংখ্যাটি চিনে নাও।"
+      },
+      "concept": {
+        "en": "A common factor divides both numbers. A common multiple is a multiple of both numbers.",
+        "bn": "সাধারণ উৎপাদক দুটি সংখ্যাকেই ভাগ করে। সাধারণ গুণিতক দুটি সংখ্যারই গুণিতক।"
+      },
+      "activityType": "choose_answer",
+      "generatorId": "FAC.COMMON",
+      "guidedCount": 2,
+      "practiceCount": 5,
+      "masteryCount": 4
+    },
+    {
+      "id": "lesson_07_05",
+      "sequence": 5,
+      "skillIds": ["FAC.MULTIPLES", "FAC.FACTORS", "FAC.FACTOR_PAIRS", "FAC.COMMON"],
+      "title": { "en": "Guardian Challenge", "bn": "অভিভাবক চ্যালেঞ্জ" },
+      "story": {
+        "en": "The Factor Forge guardian mixes multiples, factors, pairs and common relationships. Work carefully at the anvil!",
+        "bn": "উৎপাদক কারখানার অভিভাবক গুণিতক, উৎপাদক, জোড়া ও সাধারণ সম্পর্ক মিশিয়ে দেন। নেহাইয়ে সাবধানে কাজ করো!"
+      },
+      "concept": {
+        "en": "Remember: multiples jump by equal steps; factors divide exactly; pairs multiply to the number; common means shared by both.",
+        "bn": "মনে রাখো: গুণিতক সমান ধাপে লাফায়; উৎপাদক নিঃশেষে ভাগ করে; জোড়া গুণ করে সংখ্যা দেয়; সাধারণ মানে দুটিতেই আছে।"
+      },
+      "activityType": "mixed",
+      "generatorId": "FAC.GUARDIAN",
+      "guidedCount": 0,
+      "practiceCount": 0,
+      "masteryCount": 10
+    }
+  ]
+}

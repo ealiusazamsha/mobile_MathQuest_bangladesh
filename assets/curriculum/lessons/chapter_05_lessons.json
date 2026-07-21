@@ -1,0 +1,121 @@
+{
+  "contentVersion": "2026.1.1",
+  "chapterId": "chapter_05",
+  "lessons": [
+    {
+      "id": "lesson_05_01",
+      "sequence": 1,
+      "skillIds": ["OPS.SELECT_OPERATION"],
+      "title": {
+        "en": "Choosing the Right Tool",
+        "bn": "সঠিক প্রক্রিয়া বেছে নাও"
+      },
+      "story": {
+        "en": "Welcome to Operations Kingdom! Every problem here hides a clue — altogether, left over, equal groups, or share fairly. Spot the clue and you will know which operation to use.",
+        "bn": "প্রক্রিয়ার রাজ্যে স্বাগতম! এখানকার প্রতিটি সমস্যায় একটি সূত্র লুকিয়ে থাকে — মোট, বাকি, সমান দল, বা সমান ভাগ। সূত্রটি দেখলেই কোন প্রক্রিয়া লাগবে বোঝা যায়।"
+      },
+      "concept": {
+        "en": "Addition joins amounts. Subtraction finds what is left. Multiplication counts equal groups. Division shares equally. Read the story carefully before you compute.",
+        "bn": "যোগ পরিমাণ জোড়া দেয়। বিয়োগ বলে কত বাকি। গুণ সমান দল গোনে। ভাগ সমান ভাগ করে। হিসাবের আগে গল্পটি ভালো করে পড়ো।"
+      },
+      "activityType": "choose_answer",
+      "generatorId": "OPS.SELECT_OPERATION",
+      "guidedCount": 2,
+      "practiceCount": 5,
+      "masteryCount": 4
+    },
+    {
+      "id": "lesson_05_02",
+      "sequence": 2,
+      "skillIds": ["OPS.ONE_STEP"],
+      "title": {
+        "en": "One Clever Step",
+        "bn": "একটি চতুর ধাপ"
+      },
+      "story": {
+        "en": "In the market streets of Operations Kingdom, every story needs just one clear step. Choose the operation, write the number sentence, and solve.",
+        "bn": "প্রক্রিয়ার রাজ্যের বাজার পথে প্রতিটি গল্পে শুধু একটি স্পষ্ট ধাপ লাগে। প্রক্রিয়া বেছে নাও, গাণিতিক বাক্য লেখো, আর সমাধান করো।"
+      },
+      "concept": {
+        "en": "A one-step problem needs a single operation. Translate the story into a number sentence such as 24 − 9 = ? or 6 × 4 = ?, then compute carefully.",
+        "bn": "এক ধাপের সমস্যায় একটিই প্রক্রিয়া লাগে। গল্পকে গাণিতিক বাক্যে বদলাও — যেমন ২৪ − ৯ = ? বা ৬ × ৪ = ? — তারপর সাবধানে হিসাব করো।"
+      },
+      "activityType": "numeric_entry",
+      "generatorId": "OPS.ONE_STEP",
+      "guidedCount": 2,
+      "practiceCount": 5,
+      "masteryCount": 4
+    },
+    {
+      "id": "lesson_05_03",
+      "sequence": 3,
+      "skillIds": ["OPS.MULTI_STEP"],
+      "title": {
+        "en": "Two Steps on the Royal Road",
+        "bn": "রাজপথে দুই ধাপ"
+      },
+      "story": {
+        "en": "Some journeys need two moves: first gather, then give; first pack, then share. Keep each step neat and the answer will follow.",
+        "bn": "কিছু যাত্রায় দুটি পদক্ষেপ লাগে: আগে জড়ো করো, তারপর দাও; আগে গুছিয়ে রাখো, তারপর ভাগ করো। প্রতিটি ধাপ পরিষ্কার রাখলে উত্তর সহজে আসে।"
+      },
+      "concept": {
+        "en": "A two-step problem uses two operations in order. Solve the first step completely, then use that result in the second step. Never skip ahead.",
+        "bn": "দুই ধাপের সমস্যায় দুটি প্রক্রিয়া পরপর লাগে। প্রথম ধাপ পুরোপুরি সমাধান করো, তারপর সেই ফল দ্বিতীয় ধাপে ব্যবহার করো। মাঝপথ এড়িয়ে যেও না।"
+      },
+      "activityType": "numeric_entry",
+      "generatorId": "OPS.MULTI_STEP",
+      "guidedCount": 2,
+      "practiceCount": 5,
+      "masteryCount": 4
+    },
+    {
+      "id": "lesson_05_04",
+      "sequence": 4,
+      "skillIds": ["OPS.REASONABLENESS"],
+      "title": {
+        "en": "Does That Answer Make Sense?",
+        "bn": "উত্তরটি কি যুক্তিসংগত?"
+      },
+      "story": {
+        "en": "The royal accountant checks every answer with a quick estimate. If a choice is ten times too big or far too small, it cannot be right!",
+        "bn": "রাজ হিসাবরক্ষক প্রতিটি উত্তর দ্রুত আনুমানিক হিসাব দিয়ে যাচাই করেন। কোনো পছন্দ দশ গুণ বড় বা অনেক ছোট হলে তা ঠিক হতে পারে না!"
+      },
+      "concept": {
+        "en": "Estimate with rounded numbers first. A reasonable answer sits near that estimate. Exact calculation confirms the closest choice.",
+        "bn": "আগে কাছাকাছি সংখ্যা দিয়ে আনুমানিক হিসাব করো। যুক্তিসংগত উত্তর সেই আনুমানিক মানের কাছে থাকে। সঠিক হিসাব নিকটতম পছন্দটি নিশ্চিত করে।"
+      },
+      "activityType": "choose_answer",
+      "generatorId": "OPS.REASONABLENESS",
+      "guidedCount": 2,
+      "practiceCount": 5,
+      "masteryCount": 4
+    },
+    {
+      "id": "lesson_05_05",
+      "sequence": 5,
+      "skillIds": [
+        "OPS.SELECT_OPERATION",
+        "OPS.ONE_STEP",
+        "OPS.MULTI_STEP",
+        "OPS.REASONABLENESS"
+      ],
+      "title": {
+        "en": "Guardian Challenge",
+        "bn": "অভিভাবক চ্যালেঞ্জ"
+      },
+      "story": {
+        "en": "The Operations Kingdom guardian mixes every skill you have learned. Choose operations wisely, solve one-step and two-step stories, and check that answers make sense.",
+        "bn": "প্রক্রিয়ার রাজ্যের অভিভাবক তোমার শেখা সব দক্ষতা মিশিয়ে দেন। প্রক্রিয়া বুদ্ধি করে বেছে নাও, এক ধাপ ও দুই ধাপের গল্প সমাধান করো, আর উত্তর যুক্তিসংগত কিনা যাচাই করো।"
+      },
+      "concept": {
+        "en": "Use all four operations with care. Read each story twice, plan the steps, estimate when choices appear, and explain your thinking.",
+        "bn": "চারটি প্রক্রিয়াই সাবধানে ব্যবহার করো। প্রতিটি গল্প দুবার পড়ো, ধাপ পরিকল্পনা করো, পছন্দ থাকলে আনুমানিক হিসাব করো, আর তোমার চিন্তা ব্যাখ্যা করো।"
+      },
+      "activityType": "mixed",
+      "generatorId": "OPS.GUARDIAN",
+      "guidedCount": 0,
+      "practiceCount": 0,
+      "masteryCount": 10
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "contentVersion": "2026.1.1",
+  "chapterId": "chapter_09",
+  "lessons": [
+    {
+      "id": "lesson_09_01",
+      "sequence": 1,
+      "skillIds": ["DEC.NOTATION"],
+      "title": { "en": "Price Tag Decimals", "bn": "দামের ট্যাগের দশমিক" },
+      "story": {
+        "en": "Welcome to Decimal Market! Every price tag hides ones, tenths and hundredths. Read the tag and match it to the right fraction or decimal form.",
+        "bn": "দশমিক বাজারে স্বাগতম! প্রতিটি দামের ট্যাগে একক, দশমাংশ ও শতাংশ লুকিয়ে থাকে। ট্যাগ পড়ে সঠিক ভগ্নাংশ বা দশমিক রূপ মিলিয়ে নাও।"
+      },
+      "concept": {
+        "en": "The first digit after the decimal point is tenths; the second is hundredths. 0.7 means 7/10 and 0.25 means 25/100.",
+        "bn": "দশমিকের পরের প্রথম অঙ্ক দশমাংশ; দ্বিতীয় অঙ্ক শতাংশ। ০.৭ মানে ৭/১০ এবং ০.২৫ মানে ২৫/১০০।"
+      },
+      "activityType": "choose_answer",
+      "generatorId": "DEC.NOTATION",
+      "guidedCount": 2,
+      "practiceCount": 5,
+      "masteryCount": 4
+    },
+    {
+      "id": "lesson_09_02",
+      "sequence": 2,
+      "skillIds": ["DEC.TENTHS_HUNDREDTHS"],
+      "title": { "en": "Tenths & Hundredths Places", "bn": "দশমাংশ ও শতাংশের ঘর" },
+      "story": {
+        "en": "The market scale shows readings like 3.46. Spot which digit sits in the tenths place and which sits in the hundredths place.",
+        "bn": "বাজারের দাঁড়িপাল্লায় ৩.৪৬-এর মতো পাঠ দেখায়। কোন অঙ্ক দশমাংশের ঘরে আর কোনটি শতাংশের ঘরে, তা চিনে নাও।"
+      },
+      "concept": {
+        "en": "In 3.46, the digit 4 is in the tenths place and 6 is in the hundredths place. Count places carefully from the decimal point.",
+        "bn": "৩.৪৬-এ ৪ দশমাংশের ঘরে এবং ৬ শতাংশের ঘরে। দশমিক বিন্দু থেকে সাবধানে ঘর গোনো।"
+      },
+      "activityType": "numeric_entry",
+      "generatorId": "DEC.TENTHS_HUNDREDTHS",
+      "guidedCount": 2,
+      "practiceCount": 5,
+      "masteryCount": 4
+    },
+    {
+      "id": "lesson_09_03",
+      "sequence": 3,
+      "skillIds": ["DEC.COMPARE"],
+      "title": { "en": "Heavier or Lighter?", "bn": "ভারী না হালকা?" },
+      "story": {
+        "en": "Traders compare decimal weights on two pans. Line up the places, then choose <, > or =.",
+        "bn": "ব্যবসায়ীরা দুই পাল্লায় দশমিক ওজন তুলনা করেন। ঘর মিলিয়ে সাজাও, তারপর <, > বা = বেছে নাও।"
+      },
+      "concept": {
+        "en": "Compare whole parts first. If they are equal, compare tenths, then hundredths. 3.5 is greater than 3.48 because 5 tenths beats 4 tenths.",
+        "bn": "আগে পূর্ণ অংশ তুলনা করো। সমান হলে দশমাংশ, তারপর শতাংশ। ৩.৫ বড় ৩.৪৮-এর চেয়ে, কারণ ৫ দশমাংশ ৪ দশমাংশের চেয়ে বেশি।"
+      },
+      "activityType": "choose_comparison",
+      "generatorId": "DEC.COMPARE",
+      "guidedCount": 2,
+      "practiceCount": 5,
+      "masteryCount": 4
+    },
+    {
+      "id": "lesson_09_04",
+      "sequence": 4,
+      "skillIds": ["DEC.ADD_SUB"],
+      "title": { "en": "Slate Totals", "bn": "স্লেটের যোগফল" },
+      "story": {
+        "en": "Stall keepers add and subtract prices on a slate. Keep the decimal points in a straight line, then compute.",
+        "bn": "দোকানদাররা স্লেটে দাম যোগ-বিয়োগ করেন। দশমিক বিন্দু এক সোজা লাইনে রেখে হিসাব করো।"
+      },
+      "concept": {
+        "en": "To add or subtract decimals, line up the decimal points and work place by place from the right.",
+        "bn": "দশমিক যোগ বা বিয়োগ করতে দশমিক বিন্দু মিলিয়ে সাজাও এবং ডান দিক থেকে ঘর ধরে হিসাব করো।"
+      },
+      "activityType": "choose_answer",
+      "generatorId": "DEC.ADD_SUB",
+      "guidedCount": 2,
+      "practiceCount": 5,
+      "masteryCount": 4
+    },
+    {
+      "id": "lesson_09_05",
+      "sequence": 5,
+      "skillIds": ["DEC.MONEY"],
+      "title": { "en": "Taka and Poisha", "bn": "টাকা ও পয়সা" },
+      "story": {
+        "en": "In Decimal Market, every purchase uses taka and poisha. Convert, total, and give change carefully — 1 taka equals 100 poisha.",
+        "bn": "দশমিক বাজারে প্রতিটি কেনায় টাকা ও পয়সা লাগে। বদলাও, যোগ করো আর ফেরত দাও সাবধানে — ১ টাকা সমান ১০০ পয়সা।"
+      },
+      "concept": {
+        "en": "Money decimals are hundredths of a taka. ৳12.50 means 12 taka and 50 poisha, or 1250 poisha in total.",
+        "bn": "টাকার দশমিক হলো টাকার শতাংশ। ৳১২.৫০ মানে ১২ টাকা ৫০ পয়সা, বা মোট ১২৫০ পয়সা।"
+      },
+      "activityType": "numeric_entry",
+      "generatorId": "DEC.MONEY",
+      "guidedCount": 2,
+      "practiceCount": 5,
+      "masteryCount": 4
+    },
+    {
+      "id": "lesson_09_06",
+      "sequence": 6,
+      "skillIds": [
+        "DEC.NOTATION",
+        "DEC.TENTHS_HUNDREDTHS",
+        "DEC.COMPARE",
+        "DEC.ADD_SUB",
+        "DEC.MONEY"
+      ],
+      "title": { "en": "Guardian Challenge", "bn": "অভিভাবক চ্যালেঞ্জ" },
+      "story": {
+        "en": "The Decimal Market guardian mixes tags, place values, comparisons, slate totals and money change. Keep every decimal point lined up!",
+        "bn": "দশমিক বাজারের অভিভাবক ট্যাগ, স্থানীয় মান, তুলনা, স্লেটের হিসাব ও টাকার ফেরত মিশিয়ে দেন। প্রতিটি দশমিক বিন্দু সোজা রাখো!"
+      },
+      "concept": {
+        "en": "Remember: tenths and hundredths, compare place by place, line up points to add or subtract, and use 100 poisha = 1 taka.",
+        "bn": "মনে রাখো: দশমাংশ ও শতাংশ, ঘর ধরে তুলনা, যোগ-বিয়োগে বিন্দু মেলানো, আর ১০০ পয়সা = ১ টাকা।"
+      },
+      "activityType": "mixed",
+      "generatorId": "DEC.GUARDIAN",
+      "guidedCount": 0,
+      "practiceCount": 0,
+      "masteryCount": 10
+    }
+  ]
+}

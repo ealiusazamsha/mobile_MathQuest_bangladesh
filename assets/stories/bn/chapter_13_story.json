@@ -1,0 +1,37 @@
+﻿{
+  "chapterId": 13,
+  "segments": [
+    {
+      "id": "chapter-13-opening",
+      "trigger": "chapter_opened",
+      "speaker": "guide",
+      "text": "নদী তোমাকে স্বাগতম জানায়। কোণ গবেষণাগার সরল রেখা ও যত্নশীল কোণ দিয়ে দুর্গের দেয়াল মেরামত করে। আজ আমরা রেখা ও কোণ অন্বেষণ করব।",
+      "audioAsset": "audio/voice/bn/ch13_opening.wav",
+      "captionRequired": true
+    },
+    {
+      "id": "chapter-13-lesson",
+      "trigger": "lesson_opened",
+      "speaker": "guide",
+      "text": "শান্তভাবে নিশ্বাস নাও। রেখা ও কোণ বিষয়ে যা জানো তা দিয়ে রাজ্যকে সাহায্য করো।",
+      "audioAsset": "audio/voice/bn/welcome.wav",
+      "captionRequired": true
+    },
+    {
+      "id": "chapter-13-guardian",
+      "trigger": "guardian_opened",
+      "speaker": "guide",
+      "text": "একজন অভিভাবক এই স্ফটিক টুকরা পাহারা দিচ্ছে। ধৈর্য ধরে রেখা ও কোণ দক্ষতা দেখাও।",
+      "audioAsset": "audio/voice/bn/guardian.wav",
+      "captionRequired": true
+    },
+    {
+      "id": "chapter-13-complete",
+      "trigger": "chapter_completed",
+      "speaker": "guide",
+      "text": "টুকরা উজ্জ্বল! তুমি রেখা ও কোণ অধ্যায় শেষ করেছ। এগিয়ে যাও, সাহসী শিক্ষার্থী।",
+      "audioAsset": "audio/voice/bn/complete.wav",
+      "captionRequired": true
+    }
+  ]
+}

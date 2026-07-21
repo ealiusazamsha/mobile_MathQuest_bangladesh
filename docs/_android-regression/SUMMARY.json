@@ -1,0 +1,100 @@
+[
+    {
+        "File":  "about_legal_runtime_test.dart",
+        "ExitCode":  1,
+        "DurationSec":  91.7,
+        "Device":  "emulator-5554",
+        "LastStatus":  "00:11 +0 -1: Settings opens About/Legal with English copyright [E] | 00:17 +1 -2: Parent Dashboard opens About/Legal [E] | 00:19 +1 -2: Some tests failed."
+    },
+    {
+        "File":  "achievements_runtime_test.dart",
+        "ExitCode":  0,
+        "DurationSec":  78.4,
+        "Device":  "emulator-5554",
+        "LastStatus":  "00:10 +1: All tests passed!"
+    },
+    {
+        "File":  "all_guardians_runtime_test.dart",
+        "ExitCode":  0,
+        "DurationSec":  139.2,
+        "Device":  "emulator-5554",
+        "LastStatus":  "01:18 +14: All tests passed!"
+    },
+    {
+        "File":  "app_flow_test.dart",
+        "ExitCode":  0,
+        "DurationSec":  73.1,
+        "Device":  "emulator-5554",
+        "LastStatus":  "00:11 +1: All tests passed!"
+    },
+    {
+        "File":  "batch_b_progression_test.dart",
+        "ExitCode":  0,
+        "DurationSec":  85.5,
+        "Device":  "emulator-5554",
+        "LastStatus":  "00:24 +4: All tests passed!"
+    },
+    {
+        "File":  "batch_cde_progression_test.dart",
+        "ExitCode":  0,
+        "DurationSec":  90,
+        "Device":  "emulator-5554",
+        "LastStatus":  "00:29 +4: All tests passed!"
+    },
+    {
+        "File":  "chapter_01_04_runtime_test.dart",
+        "ExitCode":  0,
+        "DurationSec":  95.2,
+        "Device":  "emulator-5554",
+        "LastStatus":  "00:35 +5: All tests passed!"
+    },
+    {
+        "File":  "chapter_05_07_runtime_test.dart",
+        "ExitCode":  1,
+        "DurationSec":  158.7,
+        "Device":  "emulator-5554",
+        "LastStatus":  "01:09 +1 -2: chapter 6 opens every lesson to an activity [E] | 01:36 +1 -3: chapter 7 opens every lesson to an activity [E] | 01:38 +1 -3: Some tests failed."
+    },
+    {
+        "File":  "chapter_08_10_runtime_test.dart",
+        "ExitCode":  1,
+        "DurationSec":  170.3,
+        "Device":  "emulator-5554",
+        "LastStatus":  "01:48 +1 -4: chapter 8 fraction activity accepts interaction [E] | 01:48 +0 -5: chapter 8 locked until chapter 7 complete [E] | 01:49 +0 -5: Some tests failed."
+    },
+    {
+        "File":  "chapter_11_12_runtime_test.dart",
+        "ExitCode":  1,
+        "DurationSec":  144.2,
+        "Device":  "emulator-5554",
+        "LastStatus":  "01:21 +0 -3: chapter 11 clock activity renders [E] | 01:22 +0 -3: Some tests failed."
+    },
+    {
+        "File":  "chapter_13_14_runtime_test.dart",
+        "ExitCode":  0,
+        "DurationSec":  98.9,
+        "Device":  "emulator-5554",
+        "LastStatus":  "00:32 +3: All tests passed!"
+    },
+    {
+        "File":  "chapter_progression_test.dart",
+        "ExitCode":  0,
+        "DurationSec":  84.7,
+        "Device":  "emulator-5554",
+        "LastStatus":  "00:22 +3: All tests passed!"
+    },
+    {
+        "File":  "final_game_completion_test.dart",
+        "ExitCode":  0,
+        "DurationSec":  86.9,
+        "Device":  "emulator-5554",
+        "LastStatus":  "00:23 +2: All tests passed!"
+    },
+    {
+        "File":  "persistence_isolation_test.dart",
+        "ExitCode":  0,
+        "DurationSec":  83.2,
+        "Device":  "emulator-5554",
+        "LastStatus":  "00:20 +3: All tests passed!"
+    }
+]

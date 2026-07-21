@@ -1,0 +1,229 @@
+{
+  "contentVersion": "2026.1.1",
+  "chapterId": "chapter_01",
+  "lessons": [
+    {
+      "id": "lesson_01_01",
+      "sequence": 1,
+      "skillIds": [
+        "NUM.PLACE_VALUE"
+      ],
+      "title": {
+        "en": "The Number Towers",
+        "bn": "সংখ্যার মিনার"
+      },
+      "story": {
+        "en": "The towers of Number Valley have crumbled! Each floor of a tower is a place: ones, tens, hundreds, thousands, ten thousands. Drag the digits to rebuild them.",
+        "bn": "সংখ্যা উপত্যকার মিনারগুলো ভেঙে পড়েছে! মিনারের প্রতিটি তলা একেকটি স্থান: একক, দশক, শতক, হাজার, অযুত। অঙ্কগুলো টেনে এনে মিনারগুলো আবার গড়ে তোলো।"
+      },
+      "concept": {
+        "en": "Every digit in a number has a place. In 4,527 the 5 sits in the hundreds place, so its value is 500.",
+        "bn": "সংখ্যার প্রতিটি অঙ্কের একটি স্থান আছে। ৪৫২৭ সংখ্যায় ৫ আছে শতকের স্থানে, তাই এর মান ৫০০।"
+      },
+      "activityType": "drag_place_value",
+      "generatorId": "NUM.PLACE_VALUE",
+      "guidedCount": 2,
+      "practiceCount": 5,
+      "masteryCount": 4
+    },
+    {
+      "id": "lesson_01_02",
+      "sequence": 2,
+      "skillIds": [
+        "NUM.READ_WRITE"
+      ],
+      "title": {
+        "en": "The Talking Stones",
+        "bn": "কথা বলা পাথর"
+      },
+      "story": {
+        "en": "The ancient stones of the valley speak numbers in words! Match what they say with the right digits to wake them up.",
+        "bn": "উপত্যকার প্রাচীন পাথরগুলো কথায় সংখ্যা বলে! তাদের জাগাতে তাদের কথার সাথে সঠিক অঙ্ক মেলাও।"
+      },
+      "concept": {
+        "en": "45,270 is read as forty-five thousand two hundred seventy. Break a number into thousands, hundreds, tens and ones, then read each part.",
+        "bn": "৪৫২৭০ পড়া হয় পঁয়তাল্লিশ হাজার দুই শত সত্তর। সংখ্যাকে হাজার, শতক, দশক ও এককে ভাগ করে প্রতিটি অংশ পড়ো।"
+      },
+      "activityType": "choose_answer",
+      "generatorId": "NUM.READ_WRITE",
+      "guidedCount": 2,
+      "practiceCount": 5,
+      "masteryCount": 4
+    },
+    {
+      "id": "lesson_01_03",
+      "sequence": 3,
+      "skillIds": [
+        "NUM.FACE_VALUE"
+      ],
+      "title": {
+        "en": "The Two Values",
+        "bn": "দুই মানের রহস্য"
+      },
+      "story": {
+        "en": "Every digit wears two masks: its own face, and the value of its seat. Help the valley judge tell them apart!",
+        "bn": "প্রতিটি অঙ্কের দুটি রূপ: তার নিজের মান, আর তার আসনের মান। উপত্যকার বিচারককে এ দুটি আলাদা করতে সাহায্য করো!"
+      },
+      "concept": {
+        "en": "In 4,527 the digit 5 has face value 5 — that never changes. But its place value is 500, because it sits in the hundreds place.",
+        "bn": "৪৫২৭ সংখ্যায় ৫ অঙ্কের স্বকীয় মান ৫ — এটি কখনো বদলায় না। কিন্তু এর স্থানীয় মান ৫০০, কারণ এটি শতকের স্থানে আছে।"
+      },
+      "activityType": "choose_answer",
+      "generatorId": "NUM.FACE_VALUE",
+      "guidedCount": 2,
+      "practiceCount": 5,
+      "masteryCount": 4
+    },
+    {
+      "id": "lesson_01_04",
+      "sequence": 4,
+      "skillIds": [
+        "NUM.EXPANDED"
+      ],
+      "title": {
+        "en": "The Crystal Pieces",
+        "bn": "স্ফটিকের টুকরা"
+      },
+      "story": {
+        "en": "A crystal shard split into pieces of thousands, hundreds, tens and ones. Put the pieces together to rebuild the number.",
+        "bn": "একটি স্ফটিক টুকরা হাজার, শতক, দশক ও এককের খণ্ডে ভাগ হয়ে গেছে। খণ্ডগুলো জোড়া দিয়ে সংখ্যাটি আবার গড়ো।"
+      },
+      "concept": {
+        "en": "4,527 = 4000 + 500 + 20 + 7. This is the expanded form: each digit times the value of its place.",
+        "bn": "৪৫২৭ = ৪০০০ + ৫০০ + ২০ + ৭। এটিই বিস্তৃত রূপ: প্রতিটি অঙ্ককে তার স্থানের মান দিয়ে গুণ করা হয়।"
+      },
+      "activityType": "build_expanded_form",
+      "generatorId": "NUM.EXPANDED",
+      "guidedCount": 2,
+      "practiceCount": 5,
+      "masteryCount": 4
+    },
+    {
+      "id": "lesson_01_05",
+      "sequence": 5,
+      "skillIds": [
+        "NUM.COMPARE"
+      ],
+      "title": {
+        "en": "The Bridge of Comparison",
+        "bn": "তুলনার সেতু"
+      },
+      "story": {
+        "en": "Two villages argue about who harvested more rice. Help the judge compare the numbers!",
+        "bn": "দুটি গ্রাম তর্ক করছে কে বেশি ধান তুলেছে। বিচারককে সংখ্যা তুলনা করতে সাহায্য করো!"
+      },
+      "concept": {
+        "en": "To compare numbers, first count the digits. More digits means a bigger number. If equal, compare from the left, place by place.",
+        "bn": "সংখ্যা তুলনা করতে প্রথমে অঙ্ক গোনো। বেশি অঙ্ক মানে বড় সংখ্যা। সমান হলে বাম দিক থেকে স্থান ধরে ধরে তুলনা করো।"
+      },
+      "activityType": "choose_comparison",
+      "generatorId": "NUM.COMPARE",
+      "guidedCount": 2,
+      "practiceCount": 5,
+      "masteryCount": 4
+    },
+    {
+      "id": "lesson_01_06",
+      "sequence": 6,
+      "skillIds": [
+        "NUM.ORDER"
+      ],
+      "title": {
+        "en": "The Number Parade",
+        "bn": "সংখ্যার মিছিল"
+      },
+      "story": {
+        "en": "The numbers are marching to the castle, but they are all mixed up! Line them up from smallest to largest — or largest to smallest.",
+        "bn": "সংখ্যারা দুর্গের দিকে মিছিল করছে, কিন্তু সব এলোমেলো! তাদের ছোট থেকে বড় — অথবা বড় থেকে ছোট — ক্রমে সাজাও।"
+      },
+      "concept": {
+        "en": "To order numbers, compare them two at a time. Find the smallest first, then the next smallest, until every number has its place in line.",
+        "bn": "সংখ্যা সাজাতে দুটি করে তুলনা করো। প্রথমে সবচেয়ে ছোটটি খুঁজে নাও, তারপর তার পরেরটি — যতক্ষণ না সবাই লাইনে দাঁড়ায়।"
+      },
+      "activityType": "order_numbers",
+      "generatorId": "NUM.ORDER",
+      "guidedCount": 2,
+      "practiceCount": 5,
+      "masteryCount": 4
+    },
+    {
+      "id": "lesson_01_07",
+      "sequence": 7,
+      "skillIds": [
+        "NUM.PRED_SUCC"
+      ],
+      "title": {
+        "en": "The Neighbour Houses",
+        "bn": "প্রতিবেশী সংখ্যা"
+      },
+      "story": {
+        "en": "Every number lives between two neighbours. Knock on the doors just before and just after to deliver the valley's letters!",
+        "bn": "প্রতিটি সংখ্যা দুই প্রতিবেশীর মাঝে থাকে। উপত্যকার চিঠি পৌঁছে দিতে ঠিক আগের ও ঠিক পরের দরজায় টোকা দাও!"
+      },
+      "concept": {
+        "en": "The predecessor of a number is one less; the successor is one more. Before 4,600 comes 4,599 and after it comes 4,601.",
+        "bn": "কোনো সংখ্যার পূর্ববর্তী সংখ্যা এক কম; পরবর্তী সংখ্যা এক বেশি। ৪৬০০-এর আগে ৪৫৯৯ এবং পরে ৪৬০১।"
+      },
+      "activityType": "numeric_entry",
+      "generatorId": "NUM.PRED_SUCC",
+      "guidedCount": 2,
+      "practiceCount": 5,
+      "masteryCount": 4
+    },
+    {
+      "id": "lesson_01_08",
+      "sequence": 8,
+      "skillIds": [
+        "NUM.SEQUENCE"
+      ],
+      "title": {
+        "en": "The Broken Road",
+        "bn": "ভাঙা পথ"
+      },
+      "story": {
+        "en": "The number road to the castle is missing stones! Find the missing numbers to repair the road.",
+        "bn": "দুর্গে যাওয়ার সংখ্যার পথে পাথর হারিয়ে গেছে! হারানো সংখ্যাগুলো খুঁজে পথ মেরামত করো।"
+      },
+      "concept": {
+        "en": "Numbers in a sequence follow a rule, like adding 10 each time: 240, 250, 260, ... Find the rule, then find the missing number.",
+        "bn": "ধারার সংখ্যাগুলো একটি নিয়ম মেনে চলে, যেমন প্রতিবার ১০ যোগ: ২৪০, ২৫০, ২৬০, ... নিয়মটি বের করো, তারপর হারানো সংখ্যা খুঁজে বের করো।"
+      },
+      "activityType": "complete_sequence",
+      "generatorId": "NUM.SEQUENCE",
+      "guidedCount": 2,
+      "practiceCount": 5,
+      "masteryCount": 4
+    },
+    {
+      "id": "lesson_01_09",
+      "sequence": 9,
+      "skillIds": [
+        "NUM.PLACE_VALUE",
+        "NUM.READ_WRITE",
+        "NUM.FACE_VALUE",
+        "NUM.EXPANDED",
+        "NUM.COMPARE",
+        "NUM.ORDER",
+        "NUM.PRED_SUCC",
+        "NUM.SEQUENCE"
+      ],
+      "title": {
+        "en": "The Valley Guardian",
+        "bn": "উপত্যকার অভিভাবক"
+      },
+      "story": {
+        "en": "The Guardian of Number Valley blocks the gate to the crystal shard. Show mastery of every number skill to win the first shard!",
+        "bn": "সংখ্যা উপত্যকার অভিভাবক স্ফটিক টুকরার ফটক আগলে দাঁড়িয়ে। প্রথম টুকরাটি জিততে সংখ্যার সব দক্ষতা দেখাও!"
+      },
+      "concept": {
+        "en": "This challenge mixes every skill you learned in Number Valley. Take your time — the Guardian rewards careful thinking.",
+        "bn": "এই চ্যালেঞ্জে সংখ্যা উপত্যকায় শেখা সব দক্ষতা মিশে আছে। সময় নাও — অভিভাবক মনোযোগী চিন্তাকে পুরস্কৃত করে।"
+      },
+      "activityType": "mixed",
+      "generatorId": "NUM.GUARDIAN",
+      "guidedCount": 0,
+      "practiceCount": 0,
+      "masteryCount": 10
+    }
+  ]
+}

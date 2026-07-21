@@ -1,0 +1,224 @@
+{
+  "contentVersion": "2026.1.1",
+  "chapterId": "chapter_01",
+  "templates": [
+    {
+      "skillId": "NUM.PLACE_VALUE",
+      "generatorId": "NUM.PLACE_VALUE",
+      "questionType": "drag_place_value",
+      "difficultyParams": {
+        "1": {
+          "minimum": 100,
+          "maximum": 999
+        },
+        "2": {
+          "minimum": 1000,
+          "maximum": 9999
+        },
+        "3": {
+          "minimum": 10000,
+          "maximum": 99999
+        }
+      },
+      "reward": {
+        "baseCoins": 10,
+        "baseXp": 20
+      }
+    },
+    {
+      "skillId": "NUM.COMPARE",
+      "generatorId": "NUM.COMPARE",
+      "questionType": "choose_comparison",
+      "difficultyParams": {
+        "1": {
+          "minimum": 100,
+          "maximum": 999
+        },
+        "2": {
+          "minimum": 1000,
+          "maximum": 9999
+        },
+        "3": {
+          "minimum": 10000,
+          "maximum": 99999
+        }
+      },
+      "reward": {
+        "baseCoins": 10,
+        "baseXp": 20
+      }
+    },
+    {
+      "skillId": "NUM.EXPANDED",
+      "generatorId": "NUM.EXPANDED",
+      "questionType": "build_expanded_form",
+      "difficultyParams": {
+        "1": {
+          "minimum": 100,
+          "maximum": 999
+        },
+        "2": {
+          "minimum": 1000,
+          "maximum": 9999
+        },
+        "3": {
+          "minimum": 10000,
+          "maximum": 99999
+        }
+      },
+      "reward": {
+        "baseCoins": 12,
+        "baseXp": 24
+      }
+    },
+    {
+      "skillId": "NUM.SEQUENCE",
+      "generatorId": "NUM.SEQUENCE",
+      "questionType": "complete_sequence",
+      "difficultyParams": {
+        "1": {
+          "minimum": 10,
+          "maximum": 500,
+          "steps": [
+            1,
+            2,
+            5,
+            10
+          ]
+        },
+        "2": {
+          "minimum": 100,
+          "maximum": 5000,
+          "steps": [
+            5,
+            10,
+            25,
+            50,
+            100
+          ]
+        },
+        "3": {
+          "minimum": 1000,
+          "maximum": 90000,
+          "steps": [
+            10,
+            50,
+            100,
+            500,
+            1000
+          ]
+        }
+      },
+      "reward": {
+        "baseCoins": 12,
+        "baseXp": 24
+      }
+    },
+    {
+      "skillId": "NUM.READ_WRITE",
+      "generatorId": "NUM.READ_WRITE",
+      "questionType": "choose_answer",
+      "difficultyParams": {
+        "1": {
+          "minimum": 100,
+          "maximum": 999
+        },
+        "2": {
+          "minimum": 1000,
+          "maximum": 9999
+        },
+        "3": {
+          "minimum": 10000,
+          "maximum": 99999
+        }
+      },
+      "reward": {
+        "baseCoins": 10,
+        "baseXp": 20
+      }
+    },
+    {
+      "skillId": "NUM.FACE_VALUE",
+      "generatorId": "NUM.FACE_VALUE",
+      "questionType": "choose_answer",
+      "difficultyParams": {
+        "1": {
+          "minimum": 100,
+          "maximum": 999
+        },
+        "2": {
+          "minimum": 1000,
+          "maximum": 9999
+        },
+        "3": {
+          "minimum": 10000,
+          "maximum": 99999
+        }
+      },
+      "reward": {
+        "baseCoins": 10,
+        "baseXp": 20
+      }
+    },
+    {
+      "skillId": "NUM.ORDER",
+      "generatorId": "NUM.ORDER",
+      "questionType": "order_numbers",
+      "difficultyParams": {
+        "1": {
+          "minimum": 100,
+          "maximum": 999
+        },
+        "2": {
+          "minimum": 1000,
+          "maximum": 9999
+        },
+        "3": {
+          "minimum": 10000,
+          "maximum": 99999
+        }
+      },
+      "reward": {
+        "baseCoins": 10,
+        "baseXp": 20
+      }
+    },
+    {
+      "skillId": "NUM.PRED_SUCC",
+      "generatorId": "NUM.PRED_SUCC",
+      "questionType": "numeric_entry",
+      "difficultyParams": {
+        "1": {
+          "minimum": 100,
+          "maximum": 999
+        },
+        "2": {
+          "minimum": 1000,
+          "maximum": 9999
+        },
+        "3": {
+          "minimum": 10000,
+          "maximum": 99999
+        }
+      },
+      "reward": {
+        "baseCoins": 10,
+        "baseXp": 20
+      }
+    },
+    {
+      "skillId": "NUM.GUARDIAN",
+      "generatorId": "NUM.GUARDIAN",
+      "questionType": "mixed",
+      "difficultyParams": {
+        "1": {},
+        "2": {},
+        "3": {}
+      },
+      "reward": {
+        "baseCoins": 15,
+        "baseXp": 30
+      }
+    }
+  ]
+}

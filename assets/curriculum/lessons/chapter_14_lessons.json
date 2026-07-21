@@ -1,0 +1,106 @@
+{
+  "contentVersion": "2026.1.1",
+  "chapterId": "chapter_14",
+  "lessons": [
+    {
+      "id": "lesson_14_01",
+      "sequence": 1,
+      "skillIds": ["TRI.IDENTIFY"],
+      "title": { "en": "Spot the Triangle", "bn": "ত্রিভুজ চিনো" },
+      "story": {
+        "en": "Welcome to Triangle Mountain! Three straight sides and three corners mark every triangle on the trail.",
+        "bn": "ত্রিভুজ পর্বতে স্বাগতম! তিনটি সরল বাহু ও তিনটি কোণা পথের প্রতিটি ত্রিভুজ চিহ্নিত করে।"
+      },
+      "concept": {
+        "en": "A triangle is a closed shape with exactly 3 straight sides.",
+        "bn": "ত্রিভুজ হলো ঠিক ৩টি সরল বাহুবিশিষ্ট বদ্ধ আকৃতি।"
+      },
+      "activityType": "choose_answer",
+      "generatorId": "TRI.IDENTIFY",
+      "guidedCount": 2,
+      "practiceCount": 5,
+      "masteryCount": 4
+    },
+    {
+      "id": "lesson_14_02",
+      "sequence": 2,
+      "skillIds": ["TRI.SIDES_VERTICES"],
+      "title": { "en": "Three of Everything", "bn": "সবকিছুর তিন" },
+      "story": {
+        "en": "Climbers count sides, vertices and angles — each triangle has three of each.",
+        "bn": "পর্বতারোহীরা বাহু, শীর্ষবিন্দু ও কোণ গোনে — প্রতি ত্রিভুজে প্রতিটির তিনটি।"
+      },
+      "concept": {
+        "en": "Every triangle has 3 sides, 3 vertices and 3 angles.",
+        "bn": "প্রতিটি ত্রিভুজের ৩ বাহু, ৩ শীর্ষবিন্দু ও ৩ কোণ।"
+      },
+      "activityType": "numeric_entry",
+      "generatorId": "TRI.SIDES_VERTICES",
+      "guidedCount": 2,
+      "practiceCount": 5,
+      "masteryCount": 4
+    },
+    {
+      "id": "lesson_14_03",
+      "sequence": 3,
+      "skillIds": ["TRI.CLASSIFY"],
+      "title": { "en": "Sort by Sides", "bn": "বাহু দিয়ে ভাগ" },
+      "story": {
+        "en": "Side lengths on trail markers reveal equilateral, isosceles or scalene triangles.",
+        "bn": "পথচিহ্নের বাহুর দৈর্ঘ্য সমবাহু, সমদ্বিবাহু বা বিষমবাহু ত্রিভুজ প্রকাশ করে।"
+      },
+      "concept": {
+        "en": "Equilateral: 3 equal sides. Isosceles: 2 equal. Scalene: all different.",
+        "bn": "সমবাহু: ৩ বাহু সমান। সমদ্বিবাহু: ২ বাহু সমান। বিষমবাহু: সব আলাদা।"
+      },
+      "activityType": "choose_answer",
+      "generatorId": "TRI.CLASSIFY",
+      "guidedCount": 2,
+      "practiceCount": 5,
+      "masteryCount": 4
+    },
+    {
+      "id": "lesson_14_04",
+      "sequence": 4,
+      "skillIds": ["TRI.CONSTRUCT"],
+      "title": { "en": "Build a Triangle", "bn": "ত্রিভুজ গঠন" },
+      "story": {
+        "en": "Match equal sides for isosceles figures, and check that any two sides beat the third.",
+        "bn": "সমদ্বিবাহুর জন্য সমান বাহু মিলিয়ে নাও, আর যেকোনো দুই বাহু যেন তৃতীয়কে ছাড়ায়।"
+      },
+      "concept": {
+        "en": "Equal sides must match in an isosceles triangle. Side lengths must satisfy the triangle inequality.",
+        "bn": "সমদ্বিবাহুতে সমান বাহু মিলতে হবে। বাহুর দৈর্ঘ্য ত্রিভুজ অসমতাকে মেনে চলতে হবে।"
+      },
+      "activityType": "choose_answer",
+      "generatorId": "TRI.CONSTRUCT",
+      "guidedCount": 2,
+      "practiceCount": 5,
+      "masteryCount": 4
+    },
+    {
+      "id": "lesson_14_05",
+      "sequence": 5,
+      "skillIds": [
+        "TRI.IDENTIFY",
+        "TRI.SIDES_VERTICES",
+        "TRI.CLASSIFY",
+        "TRI.CONSTRUCT"
+      ],
+      "title": { "en": "Guardian Challenge", "bn": "অভিভাবক চ্যালেঞ্জ" },
+      "story": {
+        "en": "The Triangle Mountain guardian mixes identifying, counting, classifying and constructing. Steady steps!",
+        "bn": "ত্রিভুজ পর্বতের অভিভাবক চেনা, গোনা, শ্রেণিবিন্যাস ও গঠন মিশিয়ে দেন। স্থির পায়ে এগোও!"
+      },
+      "concept": {
+        "en": "Remember threes, side equality patterns, and the triangle inequality before each answer.",
+        "bn": "প্রতি উত্তরের আগে তিনের নিয়ম, বাহুর সমতা ও ত্রিভুজ অসমতা মনে রাখো।"
+      },
+      "activityType": "mixed",
+      "generatorId": "TRI.GUARDIAN",
+      "guidedCount": 0,
+      "practiceCount": 0,
+      "masteryCount": 10
+    }
+  ]
+}

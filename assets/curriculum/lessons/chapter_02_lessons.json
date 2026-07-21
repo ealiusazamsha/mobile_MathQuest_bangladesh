@@ -1,0 +1,120 @@
+{
+  "contentVersion": "2026.1.1",
+  "chapterId": "chapter_02",
+  "lessons": [
+    {
+      "id": "lesson_02_01",
+      "sequence": 1,
+      "skillIds": ["ADD.VERTICAL"],
+      "title": { "en": "The Village Bridge", "bn": "গ্রামের সেতু" },
+      "story": {
+        "en": "The bridge into Sum Village needs new planks! Add the planks from both banks to know how many the carpenter has in total.",
+        "bn": "যোগ গ্রামে ঢোকার সেতুতে নতুন তক্তা দরকার! দুই পাড়ের তক্তা যোগ করে বের করো ছুতোরের কাছে মোট কতটি আছে।"
+      },
+      "concept": {
+        "en": "To add large numbers, line them up by place value and add each column, starting from the ones. 234 + 145: ones 4+5=9, tens 3+4=7, hundreds 2+1=3, so 379.",
+        "bn": "বড় সংখ্যা যোগ করতে স্থানীয় মান অনুযায়ী সাজিয়ে এককের ঘর থেকে প্রতিটি ঘর যোগ করো। ২৩৪ + ১৪৫: একক ৪+৫=৯, দশক ৩+৪=৭, শতক ২+১=৩, ফল ৩৭৯।"
+      },
+      "activityType": "vertical_operation",
+      "generatorId": "ADD.VERTICAL",
+      "guidedCount": 2,
+      "practiceCount": 5,
+      "masteryCount": 4
+    },
+    {
+      "id": "lesson_02_02",
+      "sequence": 2,
+      "skillIds": ["ADD.CARRYING"],
+      "title": { "en": "The Overflowing Baskets", "bn": "উপচে পড়া ঝুড়ি" },
+      "story": {
+        "en": "Harvest baskets are overflowing! When a column of numbers overflows past 9, carry the extra ten to the next column — just like moving fruit to a bigger basket.",
+        "bn": "ফসলের ঝুড়ি উপচে পড়ছে! সংখ্যার কোনো ঘর ৯ ছাড়িয়ে গেলে বাড়তি দশটি পরের ঘরে হাতে রাখো — যেন বড় ঝুড়িতে ফল সরানো হচ্ছে।"
+      },
+      "concept": {
+        "en": "If a column adds to 10 or more, write the ones digit and carry 1. 47 + 38: ones 7+8=15, write 5 carry 1; tens 4+3+1=8, so 85.",
+        "bn": "কোনো ঘরের যোগফল ১০ বা বেশি হলে এককের অঙ্কটি লেখো আর ১ হাতে রাখো। ৪৭ + ৩৮: একক ৭+৮=১৫, ৫ লিখে ১ হাতে; দশক ৪+৩+১=৮, ফল ৮৫।"
+      },
+      "activityType": "vertical_operation",
+      "generatorId": "ADD.CARRYING",
+      "guidedCount": 2,
+      "practiceCount": 5,
+      "masteryCount": 4
+    },
+    {
+      "id": "lesson_02_03",
+      "sequence": 3,
+      "skillIds": ["SUB.VERTICAL"],
+      "title": { "en": "The Boatman's Count", "bn": "মাঝির হিসাব" },
+      "story": {
+        "en": "The boatman ferries sacks across the river. Subtract the sacks already delivered to see how many are still waiting on the bank.",
+        "bn": "মাঝি নদী পার করে বস্তা নিয়ে যায়। পৌঁছে দেওয়া বস্তাগুলো বিয়োগ করে দেখো পাড়ে আর কতটি অপেক্ষায় আছে।"
+      },
+      "concept": {
+        "en": "Subtract column by column from the ones. 568 − 234: ones 8−4=4, tens 6−3=3, hundreds 5−2=3, so 334.",
+        "bn": "এককের ঘর থেকে ঘরে ঘরে বিয়োগ করো। ৫৬৮ − ২৩৪: একক ৮−৪=৪, দশক ৬−৩=৩, শতক ৫−২=৩, ফল ৩৩৪।"
+      },
+      "activityType": "vertical_operation",
+      "generatorId": "SUB.VERTICAL",
+      "guidedCount": 2,
+      "practiceCount": 5,
+      "masteryCount": 4
+    },
+    {
+      "id": "lesson_02_04",
+      "sequence": 4,
+      "skillIds": ["SUB.BORROWING"],
+      "title": { "en": "Borrowing from the Neighbour", "bn": "প্রতিবেশীর কাছ থেকে ধার" },
+      "story": {
+        "en": "Sometimes a house in Sum Village runs short and borrows from the neighbour next door. Digits do the same: a small top digit borrows ten from the next column!",
+        "bn": "যোগ গ্রামের কোনো বাড়িতে টান পড়লে পাশের বাড়ি থেকে ধার নেয়। অঙ্করাও তাই করে: উপরের ছোট অঙ্ক পাশের ঘর থেকে দশ ধার নেয়!"
+      },
+      "concept": {
+        "en": "If the top digit is smaller, borrow 1 (worth ten) from the left. 52 − 27: ones 2<7, borrow to make 12−7=5; tens 4−2=2, so 25.",
+        "bn": "উপরের অঙ্ক ছোট হলে বাম থেকে ১ (দশের সমান) ধার করো। ৫২ − ২৭: একক ২<৭, ধার নিয়ে ১২−৭=৫; দশক ৪−২=২, ফল ২৫।"
+      },
+      "activityType": "vertical_operation",
+      "generatorId": "SUB.BORROWING",
+      "guidedCount": 2,
+      "practiceCount": 5,
+      "masteryCount": 4
+    },
+    {
+      "id": "lesson_02_05",
+      "sequence": 5,
+      "skillIds": ["AS.WORD_PROBLEMS"],
+      "title": { "en": "Market Day Stories", "bn": "হাটবারের গল্প" },
+      "story": {
+        "en": "It is market day! Listen to what the villagers bought and sold, then decide: does the story ask you to add, or to subtract?",
+        "bn": "আজ হাটবার! গ্রামবাসীরা কী কিনল আর বেচল শোনো, তারপর ঠিক করো: গল্পটি যোগ করতে বলছে, না বিয়োগ?"
+      },
+      "concept": {
+        "en": "Words like 'in total' and 'altogether' mean addition. Words like 'left', 'remaining' and 'gave away' mean subtraction. Write the number sentence first, then solve.",
+        "bn": "'মোট' বা 'একসাথে' জাতীয় কথা মানে যোগ। 'বাকি', 'অবশিষ্ট' বা 'দিয়ে দিল' মানে বিয়োগ। আগে গাণিতিক বাক্য লেখো, তারপর সমাধান করো।"
+      },
+      "activityType": "numeric_entry",
+      "generatorId": "AS.WORD_PROBLEMS",
+      "guidedCount": 2,
+      "practiceCount": 5,
+      "masteryCount": 4
+    },
+    {
+      "id": "lesson_02_06",
+      "sequence": 6,
+      "skillIds": ["ADD.VERTICAL", "ADD.CARRYING", "SUB.VERTICAL", "SUB.BORROWING", "AS.WORD_PROBLEMS"],
+      "title": { "en": "The Village Guardian", "bn": "গ্রামের অভিভাবক" },
+      "story": {
+        "en": "The Guardian of Sum Village keeps the second crystal shard. Show your addition and subtraction mastery to earn it!",
+        "bn": "যোগ গ্রামের অভিভাবকের কাছে দ্বিতীয় স্ফটিক টুকরাটি আছে। যোগ-বিয়োগের দক্ষতা দেখিয়ে সেটি জিতে নাও!"
+      },
+      "concept": {
+        "en": "This challenge mixes every Sum Village skill: careful column work, carrying, borrowing and story problems. Check each answer before you submit.",
+        "bn": "এই চ্যালেঞ্জে গ্রামের সব দক্ষতা মিশে আছে: ঘরে ঘরে হিসাব, হাতে রাখা, ধার করা আর গল্পের অঙ্ক। জমা দেওয়ার আগে উত্তর মিলিয়ে নাও।"
+      },
+      "activityType": "mixed",
+      "generatorId": "ADD.GUARDIAN",
+      "guidedCount": 0,
+      "practiceCount": 0,
+      "masteryCount": 10
+    }
+  ]
+}

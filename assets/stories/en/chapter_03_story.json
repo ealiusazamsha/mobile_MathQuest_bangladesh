@@ -1,0 +1,37 @@
+﻿{
+  "chapterId": 3,
+  "segments": [
+    {
+      "id": "chapter-03-opening",
+      "trigger": "chapter_opened",
+      "speaker": "guide",
+      "text": "Nodi welcomes you. The Forest Drumbeats teach equal groups. Multiplication grows the beat. Today we explore multiplication.",
+      "audioAsset": "audio/voice/en/ch03_opening.wav",
+      "captionRequired": true
+    },
+    {
+      "id": "chapter-03-lesson",
+      "trigger": "lesson_opened",
+      "speaker": "guide",
+      "text": "Take a calm breath. Use what you know about multiplication to help the kingdom.",
+      "audioAsset": "audio/voice/en/welcome.wav",
+      "captionRequired": true
+    },
+    {
+      "id": "chapter-03-guardian",
+      "trigger": "guardian_opened",
+      "speaker": "guide",
+      "text": "A Guardian guards this crystal shard. Show your multiplication skills with patience.",
+      "audioAsset": "audio/voice/en/guardian.wav",
+      "captionRequired": true
+    },
+    {
+      "id": "chapter-03-complete",
+      "trigger": "chapter_completed",
+      "speaker": "guide",
+      "text": "The shard shines! You completed the multiplication chapter. Onward, brave learner.",
+      "audioAsset": "audio/voice/en/complete.wav",
+      "captionRequired": true
+    }
+  ]
+}

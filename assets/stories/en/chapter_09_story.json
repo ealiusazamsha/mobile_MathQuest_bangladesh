@@ -1,0 +1,37 @@
+﻿{
+  "chapterId": 9,
+  "segments": [
+    {
+      "id": "chapter-09-opening",
+      "trigger": "chapter_opened",
+      "speaker": "guide",
+      "text": "Nodi welcomes you. Decimal Market prices need careful tenths and hundredths. Today we explore decimals.",
+      "audioAsset": "audio/voice/en/ch09_opening.wav",
+      "captionRequired": true
+    },
+    {
+      "id": "chapter-09-lesson",
+      "trigger": "lesson_opened",
+      "speaker": "guide",
+      "text": "Take a calm breath. Use what you know about decimals to help the kingdom.",
+      "audioAsset": "audio/voice/en/welcome.wav",
+      "captionRequired": true
+    },
+    {
+      "id": "chapter-09-guardian",
+      "trigger": "guardian_opened",
+      "speaker": "guide",
+      "text": "A Guardian guards this crystal shard. Show your decimals skills with patience.",
+      "audioAsset": "audio/voice/en/guardian.wav",
+      "captionRequired": true
+    },
+    {
+      "id": "chapter-09-complete",
+      "trigger": "chapter_completed",
+      "speaker": "guide",
+      "text": "The shard shines! You completed the decimals chapter. Onward, brave learner.",
+      "audioAsset": "audio/voice/en/complete.wav",
+      "captionRequired": true
+    }
+  ]
+}

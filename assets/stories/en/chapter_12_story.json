@@ -1,0 +1,37 @@
+﻿{
+  "chapterId": 12,
+  "segments": [
+    {
+      "id": "chapter-12-opening",
+      "trigger": "chapter_opened",
+      "speaker": "guide",
+      "text": "Nodi welcomes you. Data Garden surveys the community and turns tallies into clear graphs. Today we explore data.",
+      "audioAsset": "audio/voice/en/ch12_opening.wav",
+      "captionRequired": true
+    },
+    {
+      "id": "chapter-12-lesson",
+      "trigger": "lesson_opened",
+      "speaker": "guide",
+      "text": "Take a calm breath. Use what you know about data to help the kingdom.",
+      "audioAsset": "audio/voice/en/welcome.wav",
+      "captionRequired": true
+    },
+    {
+      "id": "chapter-12-guardian",
+      "trigger": "guardian_opened",
+      "speaker": "guide",
+      "text": "A Guardian guards this crystal shard. Show your data skills with patience.",
+      "audioAsset": "audio/voice/en/guardian.wav",
+      "captionRequired": true
+    },
+    {
+      "id": "chapter-12-complete",
+      "trigger": "chapter_completed",
+      "speaker": "guide",
+      "text": "The shard shines! You completed the data chapter. Onward, brave learner.",
+      "audioAsset": "audio/voice/en/complete.wav",
+      "captionRequired": true
+    }
+  ]
+}

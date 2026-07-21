@@ -1,0 +1,126 @@
+{
+  "contentVersion": "2026.1.1",
+  "chapterId": "chapter_10",
+  "lessons": [
+    {
+      "id": "lesson_10_01",
+      "sequence": 1,
+      "skillIds": ["MEA.LENGTH"],
+      "title": { "en": "Ropes and Sticks", "bn": "দড়ি ও লাঠি" },
+      "story": {
+        "en": "Welcome to Measurement Workshop! Boat ropes and classroom sticks are measured in metres and centimetres. Convert and combine lengths carefully.",
+        "bn": "পরিমাপ কর্মশালায় স্বাগতম! নৌকার দড়ি ও ক্লাসের লাঠি মিটার ও সেন্টিমিটারে মাপা হয়। দৈর্ঘ্য বদলাও ও জোড়া দাও সাবধানে।"
+      },
+      "concept": {
+        "en": "1 metre = 100 centimetres. Add or subtract lengths only when the units match.",
+        "bn": "১ মিটার = ১০০ সেন্টিমিটার। একক একই হলে তবেই দৈর্ঘ্য যোগ বা বিয়োগ করো।"
+      },
+      "activityType": "numeric_entry",
+      "generatorId": "MEA.LENGTH",
+      "guidedCount": 2,
+      "practiceCount": 5,
+      "masteryCount": 4
+    },
+    {
+      "id": "lesson_10_02",
+      "sequence": 2,
+      "skillIds": ["MEA.MASS"],
+      "title": { "en": "Market Bags", "bn": "বাজারের থলে" },
+      "story": {
+        "en": "Rice sacks and spice packets fill the workshop scale. Work in kilograms and grams — never mix the units by accident.",
+        "bn": "চালের বস্তা ও মসলার প্যাকেট কর্মশালার দাঁড়িপাল্লায় ওঠে। কিলোগ্রাম ও গ্রামে হিসাব করো — একক ভুল করে মিশিয়ে ফেলো না।"
+      },
+      "concept": {
+        "en": "1 kilogram = 1000 grams. Convert first if you need a single unit, then add.",
+        "bn": "১ কিলোগ্রাম = ১০০০ গ্রাম। একটি একক লাগলে আগে বদলাও, তারপর যোগ করো।"
+      },
+      "activityType": "numeric_entry",
+      "generatorId": "MEA.MASS",
+      "guidedCount": 2,
+      "practiceCount": 5,
+      "masteryCount": 4
+    },
+    {
+      "id": "lesson_10_03",
+      "sequence": 3,
+      "skillIds": ["MEA.CAPACITY"],
+      "title": { "en": "Jars and Cups", "bn": "কলসি ও কাপ" },
+      "story": {
+        "en": "Water jars and juice cups teach capacity. Litres and millilitres measure how much a container can hold.",
+        "bn": "পানির কলসি ও রসের কাপ ধারণক্ষমতা শেখায়। লিটার ও মিলিলিটার বলে একটি পাত্রে কত ধরে।"
+      },
+      "concept": {
+        "en": "1 litre = 1000 millilitres. Equal cups mean multiply; converting litres means multiply by 1000.",
+        "bn": "১ লিটার = ১০০০ মিলিলিটার। সমান কাপ মানে গুণ; লিটার বদলাতে ১০০০ দিয়ে গুণ।"
+      },
+      "activityType": "numeric_entry",
+      "generatorId": "MEA.CAPACITY",
+      "guidedCount": 2,
+      "practiceCount": 5,
+      "masteryCount": 4
+    },
+    {
+      "id": "lesson_10_04",
+      "sequence": 4,
+      "skillIds": ["MEA.CONVERSION"],
+      "title": { "en": "Unit Switch Bench", "bn": "একক বদলানোর বেঞ্চ" },
+      "story": {
+        "en": "The workshop bench has three levers: length, mass and capacity. Pull the right lever to switch units without changing the real amount.",
+        "bn": "কর্মশালার বেঞ্চে তিনটি হাতল: দৈর্ঘ্য, ভর ও ধারণক্ষমতা। আসল পরিমাণ না বদলে একক বদলাতে সঠিক হাতল টানো।"
+      },
+      "concept": {
+        "en": "Remember the three facts: 1 m = 100 cm, 1 kg = 1000 g, 1 l = 1000 ml. Multiply to go to the smaller unit.",
+        "bn": "তিনটি সূত্র মনে রাখো: ১ মি = ১০০ সেমি, ১ কেজি = ১০০০ গ্রাম, ১ লি = ১০০০ মিলি। ছোট এককে যেতে গুণ করো।"
+      },
+      "activityType": "choose_answer",
+      "generatorId": "MEA.CONVERSION",
+      "guidedCount": 2,
+      "practiceCount": 5,
+      "masteryCount": 4
+    },
+    {
+      "id": "lesson_10_05",
+      "sequence": 5,
+      "skillIds": ["MEA.WORD_PROBLEMS"],
+      "title": { "en": "Workshop Stories", "bn": "কর্মশালার গল্প" },
+      "story": {
+        "en": "Ribbons for craft, potato bags at the market, and water shared on a boat — each story hides a measurement question.",
+        "bn": "হস্তশিল্পের ফিতা, বাজারের আলুর থলে, আর নৌকায় ভাগ করা পানি — প্রতিটি গল্পে একটি পরিমাপের প্রশ্ন লুকিয়ে আছে।"
+      },
+      "concept": {
+        "en": "Read the story, choose the matching unit, convert if needed, then add, multiply or divide.",
+        "bn": "গল্প পড়ো, সঠিক একক বেছে নাও, দরকার হলে বদলাও, তারপর যোগ, গুণ বা ভাগ করো।"
+      },
+      "activityType": "numeric_entry",
+      "generatorId": "MEA.WORD_PROBLEMS",
+      "guidedCount": 2,
+      "practiceCount": 5,
+      "masteryCount": 4
+    },
+    {
+      "id": "lesson_10_06",
+      "sequence": 6,
+      "skillIds": [
+        "MEA.LENGTH",
+        "MEA.MASS",
+        "MEA.CAPACITY",
+        "MEA.CONVERSION",
+        "MEA.WORD_PROBLEMS"
+      ],
+      "title": { "en": "Guardian Challenge", "bn": "অভিভাবক চ্যালেঞ্জ" },
+      "story": {
+        "en": "The Measurement Workshop guardian mixes length, mass, capacity, conversions and story problems. Check your units before every answer!",
+        "bn": "পরিমাপ কর্মশালার অভিভাবক দৈর্ঘ্য, ভর, ধারণক্ষমতা, একক বদল ও গল্পের অঙ্ক মিশিয়ে দেন। প্রতি উত্তরের আগে একক যাচাই করো!"
+      },
+      "concept": {
+        "en": "Keep the key facts ready: 100 cm in a metre, 1000 g in a kilogram, 1000 ml in a litre — then compute carefully.",
+        "bn": "সূত্রগুলো হাতের কাছে রাখো: ১ মিটারে ১০০ সেমি, ১ কেজিতে ১০০০ গ্রাম, ১ লিটারে ১০০০ মিলি — তারপর সাবধানে হিসাব করো।"
+      },
+      "activityType": "mixed",
+      "generatorId": "MEA.GUARDIAN",
+      "guidedCount": 0,
+      "practiceCount": 0,
+      "masteryCount": 10
+    }
+  ]
+}

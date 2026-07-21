@@ -1,0 +1,106 @@
+{
+  "contentVersion": "2026.1.1",
+  "chapterId": "chapter_12",
+  "lessons": [
+    {
+      "id": "lesson_12_01",
+      "sequence": 1,
+      "skillIds": ["DATA.COLLECT"],
+      "title": { "en": "Garden Collecting", "bn": "বাগানে সংগ্রহ" },
+      "story": {
+        "en": "Welcome to Data Garden! Children gather mangoes, lychees and flowers. Count one kind carefully.",
+        "bn": "উপাত্ত বাগানে স্বাগতম! শিশুরা আম, লিচু ও ফুল জড়ো করে। একটি ধরন সাবধানে গোনো।"
+      },
+      "concept": {
+        "en": "Collecting data means listing items, then counting how many match a chosen kind.",
+        "bn": "উপাত্ত সংগ্রহ মানে তালিকা করা, তারপর বেছে নেওয়া ধরনটি কতবার আছে গোনা।"
+      },
+      "activityType": "numeric_entry",
+      "generatorId": "DATA.COLLECT",
+      "guidedCount": 2,
+      "practiceCount": 5,
+      "masteryCount": 4
+    },
+    {
+      "id": "lesson_12_02",
+      "sequence": 2,
+      "skillIds": ["DATA.TALLY"],
+      "title": { "en": "Tally Sticks", "bn": "ট্যালির দাগ" },
+      "story": {
+        "en": "Garden keepers mark votes with tally sticks. Groups of five make counting fast.",
+        "bn": "বাগানরক্ষীরা ট্যালির দাগ দিয়ে ভোট রাখে। পাঁচের দল গোনা দ্রুত করে।"
+      },
+      "concept": {
+        "en": "Each group of five tally marks stands for 5. Count groups, then leftovers.",
+        "bn": "পাঁচটি ট্যালি দাগের প্রতি দল মানে ৫। আগে দল গোনো, তারপর বাকি।"
+      },
+      "activityType": "choose_answer",
+      "generatorId": "DATA.TALLY",
+      "guidedCount": 2,
+      "practiceCount": 5,
+      "masteryCount": 4
+    },
+    {
+      "id": "lesson_12_03",
+      "sequence": 3,
+      "skillIds": ["DATA.TABLES"],
+      "title": { "en": "Flower Tables", "bn": "ফুলের সারণি" },
+      "story": {
+        "en": "Roses, marigolds and jasmine sit in neat table cells. Read the number beside the label you need.",
+        "bn": "গোলাপ, গাঁদা ও জুঁই সাজানো সারণির ঘরে। যে লেবেল লাগে তার পাশের সংখ্যা পড়ো।"
+      },
+      "concept": {
+        "en": "A table pairs a category with a count. Find the matching row and read its number.",
+        "bn": "সারণি একটি শ্রেণির সাথে একটি সংখ্যা জোড়া দেয়। মিল সারি খুঁজে সংখ্যা পড়ো।"
+      },
+      "activityType": "numeric_entry",
+      "generatorId": "DATA.TABLES",
+      "guidedCount": 2,
+      "practiceCount": 5,
+      "masteryCount": 4
+    },
+    {
+      "id": "lesson_12_04",
+      "sequence": 4,
+      "skillIds": ["DATA.INTERPRET"],
+      "title": { "en": "Reading the Garden", "bn": "বাগান পড়া" },
+      "story": {
+        "en": "Boats, rickshaws and buses near the river ask: who is most, who is least, what is the total?",
+        "bn": "নদীর কাছে নৌকা, রিকশা ও বাস জিজ্ঞাসা করে: কে বেশি, কে কম, মোট কত?"
+      },
+      "concept": {
+        "en": "Interpret data by comparing counts or adding them for a total.",
+        "bn": "সংখ্যা তুলনা করে বা যোগ করে মোট বের করে উপাত্ত ব্যাখ্যা করো।"
+      },
+      "activityType": "choose_answer",
+      "generatorId": "DATA.INTERPRET",
+      "guidedCount": 2,
+      "practiceCount": 5,
+      "masteryCount": 4
+    },
+    {
+      "id": "lesson_12_05",
+      "sequence": 5,
+      "skillIds": [
+        "DATA.COLLECT",
+        "DATA.TALLY",
+        "DATA.TABLES",
+        "DATA.INTERPRET"
+      ],
+      "title": { "en": "Guardian Challenge", "bn": "অভিভাবক চ্যালেঞ্জ" },
+      "story": {
+        "en": "The Data Garden guardian mixes collecting, tallies, tables and interpretation. Check every count!",
+        "bn": "উপাত্ত বাগানের অভিভাবক সংগ্রহ, ট্যালি, সারণি ও ব্যাখ্যা মিশিয়ে দেন। প্রতি গোনা যাচাই করো!"
+      },
+      "concept": {
+        "en": "Read the question first: count, convert a tally, look up a cell, or compare totals.",
+        "bn": "আগে প্রশ্ন পড়ো: গোনা, ট্যালি বদলানো, ঘর দেখা, না কি তুলনা।"
+      },
+      "activityType": "mixed",
+      "generatorId": "DATA.GUARDIAN",
+      "guidedCount": 0,
+      "practiceCount": 0,
+      "masteryCount": 10
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+[
+    {
+        "File":  "about_legal_runtime_test.dart",
+        "ExitCode":  0,
+        "DurationSec":  97.7,
+        "Device":  "emulator-5554",
+        "Result":  "00:23 +3: All tests passed!"
+    },
+    {
+        "File":  "achievements_runtime_test.dart",
+        "ExitCode":  0,
+        "DurationSec":  95.6,
+        "Device":  "emulator-5554",
+        "Result":  "00:12 +1: All tests passed!"
+    },
+    {
+        "File":  "all_guardians_runtime_test.dart",
+        "ExitCode":  0,
+        "DurationSec":  193.8,
+        "Device":  "emulator-5554",
+        "Result":  "01:58 +14: All tests passed!"
+    },
+    {
+        "File":  "app_flow_test.dart",
+        "ExitCode":  0,
+        "DurationSec":  82.5,
+        "Device":  "emulator-5554",
+        "Result":  "00:11 +1: All tests passed!"
+    },
+    {
+        "File":  "batch_b_progression_test.dart",
+        "ExitCode":  0,
+        "DurationSec":  97.2,
+        "Device":  "emulator-5554",
+        "Result":  "00:30 +4: All tests passed!"
+    },
+    {
+        "File":  "batch_cde_progression_test.dart",
+        "ExitCode":  0,
+        "DurationSec":  101.5,
+        "Device":  "emulator-5554",
+        "Result":  "00:34 +4: All tests passed!"
+    },
+    {
+        "File":  "chapter_01_04_runtime_test.dart",
+        "ExitCode":  0,
+        "DurationSec":  105,
+        "Device":  "emulator-5554",
+        "Result":  "00:39 +5: All tests passed!"
+    },
+    {
+        "File":  "chapter_05_07_runtime_test.dart",
+        "ExitCode":  0,
+        "DurationSec":  141.9,
+        "Device":  "emulator-5554",
+        "Result":  "01:13 +4: All tests passed!"
+    },
+    {
+        "File":  "chapter_08_10_runtime_test.dart",
+        "ExitCode":  0,
+        "DurationSec":  161.3,
+        "Device":  "emulator-5554",
+        "Result":  "01:35 +5: All tests passed!"
+    },
+    {
+        "File":  "chapter_11_12_runtime_test.dart",
+        "ExitCode":  0,
+        "DurationSec":  129.5,
+        "Device":  "emulator-5554",
+        "Result":  "01:03 +3: All tests passed!"
+    },
+    {
+        "File":  "chapter_13_14_runtime_test.dart",
+        "ExitCode":  0,
+        "DurationSec":  103.6,
+        "Device":  "emulator-5554",
+        "Result":  "00:36 +3: All tests passed!"
+    },
+    {
+        "File":  "chapter_progression_test.dart",
+        "ExitCode":  0,
+        "DurationSec":  91.1,
+        "Device":  "emulator-5554",
+        "Result":  "00:24 +3: All tests passed!"
+    },
+    {
+        "File":  "final_game_completion_test.dart",
+        "ExitCode":  0,
+        "DurationSec":  92.8,
+        "Device":  "emulator-5554",
+        "Result":  "00:26 +2: All tests passed!"
+    },
+    {
+        "File":  "persistence_isolation_test.dart",
+        "ExitCode":  0,
+        "DurationSec":  88.2,
+        "Device":  "emulator-5554",
+        "Result":  "00:22 +3: All tests passed!"
+    }
+]

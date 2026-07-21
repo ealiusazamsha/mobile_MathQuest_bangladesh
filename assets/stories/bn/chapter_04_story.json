@@ -1,0 +1,37 @@
+﻿{
+  "chapterId": 4,
+  "segments": [
+    {
+      "id": "chapter-04-opening",
+      "trigger": "chapter_opened",
+      "speaker": "guide",
+      "text": "নদী তোমাকে স্বাগতম জানায়। ভাগ বন্দরে ধরা মাছ মাঝিদের মধ্যে ন্যায্যভাবে ভাগ হয়। আজ আমরা ভাগ অন্বেষণ করব।",
+      "audioAsset": "audio/voice/bn/ch04_opening.wav",
+      "captionRequired": true
+    },
+    {
+      "id": "chapter-04-lesson",
+      "trigger": "lesson_opened",
+      "speaker": "guide",
+      "text": "শান্তভাবে নিশ্বাস নাও। ভাগ বিষয়ে যা জানো তা দিয়ে রাজ্যকে সাহায্য করো।",
+      "audioAsset": "audio/voice/bn/welcome.wav",
+      "captionRequired": true
+    },
+    {
+      "id": "chapter-04-guardian",
+      "trigger": "guardian_opened",
+      "speaker": "guide",
+      "text": "একজন অভিভাবক এই স্ফটিক টুকরা পাহারা দিচ্ছে। ধৈর্য ধরে ভাগ দক্ষতা দেখাও।",
+      "audioAsset": "audio/voice/bn/guardian.wav",
+      "captionRequired": true
+    },
+    {
+      "id": "chapter-04-complete",
+      "trigger": "chapter_completed",
+      "speaker": "guide",
+      "text": "টুকরা উজ্জ্বল! তুমি ভাগ অধ্যায় শেষ করেছ। এগিয়ে যাও, সাহসী শিক্ষার্থী।",
+      "audioAsset": "audio/voice/bn/complete.wav",
+      "captionRequired": true
+    }
+  ]
+}

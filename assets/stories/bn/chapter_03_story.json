@@ -1,0 +1,37 @@
+﻿{
+  "chapterId": 3,
+  "segments": [
+    {
+      "id": "chapter-03-opening",
+      "trigger": "chapter_opened",
+      "speaker": "guide",
+      "text": "নদী তোমাকে স্বাগতম জানায়। বনের ঢাকের তাল সমান দল শেখায়। গুণ অঙ্ক তালকে বাড়ায়। আজ আমরা গুণ অন্বেষণ করব।",
+      "audioAsset": "audio/voice/bn/ch03_opening.wav",
+      "captionRequired": true
+    },
+    {
+      "id": "chapter-03-lesson",
+      "trigger": "lesson_opened",
+      "speaker": "guide",
+      "text": "শান্তভাবে নিশ্বাস নাও। গুণ বিষয়ে যা জানো তা দিয়ে রাজ্যকে সাহায্য করো।",
+      "audioAsset": "audio/voice/bn/welcome.wav",
+      "captionRequired": true
+    },
+    {
+      "id": "chapter-03-guardian",
+      "trigger": "guardian_opened",
+      "speaker": "guide",
+      "text": "একজন অভিভাবক এই স্ফটিক টুকরা পাহারা দিচ্ছে। ধৈর্য ধরে গুণ দক্ষতা দেখাও।",
+      "audioAsset": "audio/voice/bn/guardian.wav",
+      "captionRequired": true
+    },
+    {
+      "id": "chapter-03-complete",
+      "trigger": "chapter_completed",
+      "speaker": "guide",
+      "text": "টুকরা উজ্জ্বল! তুমি গুণ অধ্যায় শেষ করেছ। এগিয়ে যাও, সাহসী শিক্ষার্থী।",
+      "audioAsset": "audio/voice/bn/complete.wav",
+      "captionRequired": true
+    }
+  ]
+}

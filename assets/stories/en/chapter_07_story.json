@@ -1,0 +1,37 @@
+﻿{
+  "chapterId": 7,
+  "segments": [
+    {
+      "id": "chapter-07-opening",
+      "trigger": "chapter_opened",
+      "speaker": "guide",
+      "text": "Nodi welcomes you. Factor Forge links numbers that share hidden families of factors. Today we explore multiples and factors.",
+      "audioAsset": "audio/voice/en/ch07_opening.wav",
+      "captionRequired": true
+    },
+    {
+      "id": "chapter-07-lesson",
+      "trigger": "lesson_opened",
+      "speaker": "guide",
+      "text": "Take a calm breath. Use what you know about multiples and factors to help the kingdom.",
+      "audioAsset": "audio/voice/en/welcome.wav",
+      "captionRequired": true
+    },
+    {
+      "id": "chapter-07-guardian",
+      "trigger": "guardian_opened",
+      "speaker": "guide",
+      "text": "A Guardian guards this crystal shard. Show your multiples and factors skills with patience.",
+      "audioAsset": "audio/voice/en/guardian.wav",
+      "captionRequired": true
+    },
+    {
+      "id": "chapter-07-complete",
+      "trigger": "chapter_completed",
+      "speaker": "guide",
+      "text": "The shard shines! You completed the multiples and factors chapter. Onward, brave learner.",
+      "audioAsset": "audio/voice/en/complete.wav",
+      "captionRequired": true
+    }
+  ]
+}

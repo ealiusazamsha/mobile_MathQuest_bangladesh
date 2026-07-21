@@ -1,0 +1,37 @@
+﻿{
+  "chapterId": 14,
+  "segments": [
+    {
+      "id": "chapter-14-opening",
+      "trigger": "chapter_opened",
+      "speaker": "guide",
+      "text": "নদী তোমাকে স্বাগতম জানায়। ত্রিভুজ পর্বত মজবুত ত্রিভুজের নকশায় শেষ স্ফটিক পথ খুলে দেয়। আজ আমরা ত্রিভুজ অন্বেষণ করব।",
+      "audioAsset": "audio/voice/bn/ch14_opening.wav",
+      "captionRequired": true
+    },
+    {
+      "id": "chapter-14-lesson",
+      "trigger": "lesson_opened",
+      "speaker": "guide",
+      "text": "শান্তভাবে নিশ্বাস নাও। ত্রিভুজ বিষয়ে যা জানো তা দিয়ে রাজ্যকে সাহায্য করো।",
+      "audioAsset": "audio/voice/bn/welcome.wav",
+      "captionRequired": true
+    },
+    {
+      "id": "chapter-14-guardian",
+      "trigger": "guardian_opened",
+      "speaker": "guide",
+      "text": "একজন অভিভাবক এই স্ফটিক টুকরা পাহারা দিচ্ছে। ধৈর্য ধরে ত্রিভুজ দক্ষতা দেখাও।",
+      "audioAsset": "audio/voice/bn/guardian.wav",
+      "captionRequired": true
+    },
+    {
+      "id": "chapter-14-complete",
+      "trigger": "chapter_completed",
+      "speaker": "guide",
+      "text": "টুকরা উজ্জ্বল! তুমি ত্রিভুজ অধ্যায় শেষ করেছ। এগিয়ে যাও, সাহসী শিক্ষার্থী।",
+      "audioAsset": "audio/voice/bn/complete.wav",
+      "captionRequired": true
+    }
+  ]
+}

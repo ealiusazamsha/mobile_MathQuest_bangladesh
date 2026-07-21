@@ -1,0 +1,37 @@
+﻿{
+  "chapterId": 13,
+  "segments": [
+    {
+      "id": "chapter-13-opening",
+      "trigger": "chapter_opened",
+      "speaker": "guide",
+      "text": "Nodi welcomes you. Angle Laboratory repairs castle walls with straight lines and careful angles. Today we explore lines and angles.",
+      "audioAsset": "audio/voice/en/ch13_opening.wav",
+      "captionRequired": true
+    },
+    {
+      "id": "chapter-13-lesson",
+      "trigger": "lesson_opened",
+      "speaker": "guide",
+      "text": "Take a calm breath. Use what you know about lines and angles to help the kingdom.",
+      "audioAsset": "audio/voice/en/welcome.wav",
+      "captionRequired": true
+    },
+    {
+      "id": "chapter-13-guardian",
+      "trigger": "guardian_opened",
+      "speaker": "guide",
+      "text": "A Guardian guards this crystal shard. Show your lines and angles skills with patience.",
+      "audioAsset": "audio/voice/en/guardian.wav",
+      "captionRequired": true
+    },
+    {
+      "id": "chapter-13-complete",
+      "trigger": "chapter_completed",
+      "speaker": "guide",
+      "text": "The shard shines! You completed the lines and angles chapter. Onward, brave learner.",
+      "audioAsset": "audio/voice/en/complete.wav",
+      "captionRequired": true
+    }
+  ]
+}

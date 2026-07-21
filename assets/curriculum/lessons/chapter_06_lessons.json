@@ -1,0 +1,101 @@
+{
+  "contentVersion": "2026.1.1",
+  "chapterId": "chapter_06",
+  "lessons": [
+    {
+      "id": "lesson_06_01",
+      "sequence": 1,
+      "skillIds": ["SYM.OPERATIONS"],
+      "title": { "en": "The Missing Symbol", "bn": "অনুপস্থিত চিহ্ন" },
+      "story": {
+        "en": "At Symbol Temple, every equation hides a symbol in a stone box. Choose +, −, × or ÷ so the statement becomes true.",
+        "bn": "প্রতীক মন্দিরে প্রতিটি সমীকরণে একটি পাথরের বাক্সে চিহ্ন লুকিয়ে থাকে। +, −, × বা ÷ বেছে নাও যাতে বাক্যটি সত্য হয়।"
+      },
+      "concept": {
+        "en": "Operation symbols tell you what to do with numbers. Try each symbol carefully until both sides match.",
+        "bn": "প্রক্রিয়ার চিহ্ন বলে সংখ্যা দিয়ে কী করতে হবে। দুই দিক মিল না হওয়া পর্যন্ত প্রতিটি চিহ্ন সাবধানে চেষ্টা করো।"
+      },
+      "activityType": "choose_answer",
+      "generatorId": "SYM.OPERATIONS",
+      "guidedCount": 2,
+      "practiceCount": 5,
+      "masteryCount": 4
+    },
+    {
+      "id": "lesson_06_02",
+      "sequence": 2,
+      "skillIds": ["SYM.COMPARISON"],
+      "title": { "en": "Balancing Two Sides", "bn": "দুই দিকের ভারসাম্য" },
+      "story": {
+        "en": "The temple scales compare two expressions. Work each side, then choose <, > or =.",
+        "bn": "মন্দিরের দাঁড়িপাল্লা দুটি রাশি তুলনা করে। প্রতিটি দিক হিসাব করো, তারপর <, > বা = বেছে নাও।"
+      },
+      "concept": {
+        "en": "Compare expression values, not just the written digits. Equal sides get =; otherwise use < or >.",
+        "bn": "শুধু লেখা অঙ্ক নয়, রাশির মান তুলনা করো। সমান হলে =; নাহলে < বা > ব্যবহার করো।"
+      },
+      "activityType": "choose_comparison",
+      "generatorId": "SYM.COMPARISON",
+      "guidedCount": 2,
+      "practiceCount": 5,
+      "masteryCount": 4
+    },
+    {
+      "id": "lesson_06_03",
+      "sequence": 3,
+      "skillIds": ["SYM.BRACKETS"],
+      "title": { "en": "Brackets First", "bn": "আগে বন্ধনী" },
+      "story": {
+        "en": "Priests of the temple always open the brackets before anything else. Follow that rule and the value becomes clear.",
+        "bn": "মন্দিরের পুরোহিতরা সবকিছুর আগে বন্ধনী খোলেন। সেই নিয়ম মানলে মান সহজে পাওয়া যায়।"
+      },
+      "concept": {
+        "en": "Order of operations: brackets first, then × or ÷, then + or −. Finish the ( ) completely before the next step.",
+        "bn": "প্রক্রিয়ার ক্রম: আগে বন্ধনী, তারপর × বা ÷, তারপর + বা −। পরের ধাপের আগে ( ) পুরোপুরি শেষ করো।"
+      },
+      "activityType": "numeric_entry",
+      "generatorId": "SYM.BRACKETS",
+      "guidedCount": 2,
+      "practiceCount": 5,
+      "masteryCount": 4
+    },
+    {
+      "id": "lesson_06_04",
+      "sequence": 4,
+      "skillIds": ["SYM.SENTENCES"],
+      "title": { "en": "Stories into Sentences", "bn": "গল্প থেকে গাণিতিক বাক্য" },
+      "story": {
+        "en": "Every market story can become a number sentence. Match the words to the correct symbols and numbers.",
+        "bn": "বাজারের প্রতিটি গল্প একটি গাণিতিক বাক্য হতে পারে। শব্দের সাথে সঠিক চিহ্ন ও সংখ্যা মেলো।"
+      },
+      "concept": {
+        "en": "A number sentence records a story with digits and symbols, such as 12 − 5 = 7. Choose the sentence that matches the meaning.",
+        "bn": "গাণিতিক বাক্য গল্পকে অঙ্ক ও চিহ্ন দিয়ে লেখে, যেমন ১২ − ৫ = ৭। অর্থের সাথে যে বাক্য মেলে সেটি বেছে নাও।"
+      },
+      "activityType": "choose_answer",
+      "generatorId": "SYM.SENTENCES",
+      "guidedCount": 2,
+      "practiceCount": 5,
+      "masteryCount": 4
+    },
+    {
+      "id": "lesson_06_05",
+      "sequence": 5,
+      "skillIds": ["SYM.OPERATIONS", "SYM.COMPARISON", "SYM.BRACKETS", "SYM.SENTENCES"],
+      "title": { "en": "Guardian Challenge", "bn": "অভিভাবক চ্যালেঞ্জ" },
+      "story": {
+        "en": "The Symbol Temple guardian mixes every symbol skill. Read carefully, respect brackets, and choose true statements.",
+        "bn": "প্রতীক মন্দিরের অভিভাবক সব চিহ্ন-দক্ষতা মিশিয়ে দেন। মনোযোগ দিয়ে পড়ো, বন্ধনী মান্য করো, আর সত্য বাক্য বেছে নাও।"
+      },
+      "concept": {
+        "en": "Use symbols with meaning. Check each side, honour brackets, and match stories to sentences.",
+        "bn": "অর্থসহ চিহ্ন ব্যবহার করো। প্রতিটি দিক যাচাই করো, বন্ধনী মান্য করো, আর গল্পের সাথে বাক্য মেলো।"
+      },
+      "activityType": "mixed",
+      "generatorId": "SYM.GUARDIAN",
+      "guidedCount": 0,
+      "practiceCount": 0,
+      "masteryCount": 10
+    }
+  ]
+}

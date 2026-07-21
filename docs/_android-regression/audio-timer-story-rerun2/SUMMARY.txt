@@ -1,0 +1,8 @@
+bangla_full_route_test|FAIL|03:00 +4 -1: Some tests failed.
+batch_cde_progression_test|PASS|01:45 +4: All tests passed!
+chapter_08_10_runtime_test|PASS|03:04 +5: All tests passed!
+reduced_motion_runtime_test|FAIL|00:00 +0 -1: Some tests failed.
+screenshot_evidence_test|FAIL|04:11 +0 -1: Some tests failed.
+story_journal_runtime_test|PASS|01:09 +1: All tests passed!
+story_progression_runtime_test|PASS|00:59 +1: All tests passed!
+timer_runtime_test|PASS|01:02 +1: All tests passed!

@@ -1,0 +1,390 @@
+{
+  "contentVersion": "2026.1.0",
+  "curriculum": "NCTB Class Four Mathematics 2026",
+  "chapters": [
+    {
+      "id": "chapter_01",
+      "sequence": 1,
+      "titleKey": "chapterTitle.chapter_01",
+      "regionKey": "region.chapter_01",
+      "regionTheme": "number_valley",
+      "prerequisiteChapterIds": [],
+      "skillIds": [
+        "NUM.PLACE_VALUE",
+        "NUM.READ_WRITE",
+        "NUM.FACE_VALUE",
+        "NUM.EXPANDED",
+        "NUM.COMPARE",
+        "NUM.ORDER",
+        "NUM.PRED_SUCC",
+        "NUM.SEQUENCE"
+      ],
+      "lessonIds": [
+        "lesson_01_01",
+        "lesson_01_02",
+        "lesson_01_03",
+        "lesson_01_04",
+        "lesson_01_05",
+        "lesson_01_06",
+        "lesson_01_07",
+        "lesson_01_08",
+        "lesson_01_09"
+      ],
+      "assessmentId": "assessment_chapter_01",
+      "playable": true,
+      "contentVersion": "2026.1.0"
+    },
+    {
+      "id": "chapter_02",
+      "sequence": 2,
+      "titleKey": "chapterTitle.chapter_02",
+      "regionKey": "region.chapter_02",
+      "regionTheme": "sum_village",
+      "prerequisiteChapterIds": [
+        "chapter_01"
+      ],
+      "skillIds": [
+        "ADD.VERTICAL",
+        "ADD.CARRYING",
+        "SUB.VERTICAL",
+        "SUB.BORROWING",
+        "AS.WORD_PROBLEMS"
+      ],
+      "lessonIds": [
+        "lesson_02_01",
+        "lesson_02_02",
+        "lesson_02_03",
+        "lesson_02_04",
+        "lesson_02_05",
+        "lesson_02_06"
+      ],
+      "assessmentId": "assessment_chapter_02",
+      "playable": true,
+      "contentVersion": "2026.1.0"
+    },
+    {
+      "id": "chapter_03",
+      "sequence": 3,
+      "titleKey": "chapterTitle.chapter_03",
+      "regionKey": "region.chapter_03",
+      "regionTheme": "multiplication_forest",
+      "prerequisiteChapterIds": [
+        "chapter_02"
+      ],
+      "skillIds": [
+        "MUL.EQUAL_GROUPS",
+        "MUL.ARRAYS",
+        "MUL.FACTS",
+        "MUL.MULTI_DIGIT",
+        "MUL.WORD_PROBLEMS"
+      ],
+      "lessonIds": [
+        "lesson_03_01",
+        "lesson_03_02",
+        "lesson_03_03",
+        "lesson_03_04",
+        "lesson_03_05",
+        "lesson_03_06"
+      ],
+      "assessmentId": "assessment_chapter_03",
+      "playable": true,
+      "contentVersion": "2026.1.0"
+    },
+    {
+      "id": "chapter_04",
+      "sequence": 4,
+      "titleKey": "chapterTitle.chapter_04",
+      "regionKey": "region.chapter_04",
+      "regionTheme": "division_harbour",
+      "prerequisiteChapterIds": [
+        "chapter_03"
+      ],
+      "skillIds": [
+        "DIV.SHARING",
+        "DIV.GROUPING",
+        "DIV.REMAINDER",
+        "DIV.LONG",
+        "DIV.WORD_PROBLEMS"
+      ],
+      "lessonIds": [
+        "lesson_04_01",
+        "lesson_04_02",
+        "lesson_04_03",
+        "lesson_04_04",
+        "lesson_04_05",
+        "lesson_04_06"
+      ],
+      "assessmentId": "assessment_chapter_04",
+      "playable": true,
+      "contentVersion": "2026.1.0"
+    },
+    {
+      "id": "chapter_05",
+      "sequence": 5,
+      "titleKey": "chapterTitle.chapter_05",
+      "regionKey": "region.chapter_05",
+      "regionTheme": "operations_kingdom",
+      "prerequisiteChapterIds": [
+        "chapter_04"
+      ],
+      "skillIds": [
+        "OPS.SELECT_OPERATION",
+        "OPS.ONE_STEP",
+        "OPS.MULTI_STEP",
+        "OPS.REASONABLENESS"
+      ],
+      "lessonIds": [
+        "lesson_05_01",
+        "lesson_05_02",
+        "lesson_05_03",
+        "lesson_05_04",
+        "lesson_05_05"
+      ],
+      "assessmentId": "assessment_chapter_05",
+      "playable": true,
+      "contentVersion": "2026.1.1"
+    },
+    {
+      "id": "chapter_06",
+      "sequence": 6,
+      "titleKey": "chapterTitle.chapter_06",
+      "regionKey": "region.chapter_06",
+      "regionTheme": "symbol_temple",
+      "prerequisiteChapterIds": [
+        "chapter_05"
+      ],
+      "skillIds": [
+        "SYM.OPERATIONS",
+        "SYM.COMPARISON",
+        "SYM.BRACKETS",
+        "SYM.SENTENCES"
+      ],
+      "lessonIds": [
+        "lesson_06_01",
+        "lesson_06_02",
+        "lesson_06_03",
+        "lesson_06_04",
+        "lesson_06_05"
+      ],
+      "assessmentId": "assessment_chapter_06",
+      "playable": true,
+      "contentVersion": "2026.1.1"
+    },
+    {
+      "id": "chapter_07",
+      "sequence": 7,
+      "titleKey": "chapterTitle.chapter_07",
+      "regionKey": "region.chapter_07",
+      "regionTheme": "factor_forge",
+      "prerequisiteChapterIds": [
+        "chapter_06"
+      ],
+      "skillIds": [
+        "FAC.MULTIPLES",
+        "FAC.FACTORS",
+        "FAC.FACTOR_PAIRS",
+        "FAC.COMMON"
+      ],
+      "lessonIds": [
+        "lesson_07_01",
+        "lesson_07_02",
+        "lesson_07_03",
+        "lesson_07_04",
+        "lesson_07_05"
+      ],
+      "assessmentId": "assessment_chapter_07",
+      "playable": true,
+      "contentVersion": "2026.1.1"
+    },
+    {
+      "id": "chapter_08",
+      "sequence": 8,
+      "titleKey": "chapterTitle.chapter_08",
+      "regionKey": "region.chapter_08",
+      "regionTheme": "fraction_islands",
+      "prerequisiteChapterIds": [
+        "chapter_07"
+      ],
+      "skillIds": [
+        "FRAC.EQUAL_PARTS",
+        "FRAC.REPRESENT",
+        "FRAC.COMPARE",
+        "FRAC.EQUIVALENT",
+        "FRAC.ADD_SUB"
+      ],
+      "lessonIds": [
+        "lesson_08_01",
+        "lesson_08_02",
+        "lesson_08_03",
+        "lesson_08_04",
+        "lesson_08_05",
+        "lesson_08_06"
+      ],
+      "assessmentId": "assessment_chapter_08",
+      "playable": true,
+      "contentVersion": "2026.1.1"
+    },
+    {
+      "id": "chapter_09",
+      "sequence": 9,
+      "titleKey": "chapterTitle.chapter_09",
+      "regionKey": "region.chapter_09",
+      "regionTheme": "decimal_market",
+      "prerequisiteChapterIds": [
+        "chapter_08"
+      ],
+      "skillIds": [
+        "DEC.NOTATION",
+        "DEC.TENTHS_HUNDREDTHS",
+        "DEC.COMPARE",
+        "DEC.ADD_SUB",
+        "DEC.MONEY"
+      ],
+      "lessonIds": [
+        "lesson_09_01",
+        "lesson_09_02",
+        "lesson_09_03",
+        "lesson_09_04",
+        "lesson_09_05",
+        "lesson_09_06"
+      ],
+      "assessmentId": "assessment_chapter_09",
+      "playable": true,
+      "contentVersion": "2026.1.1"
+    },
+    {
+      "id": "chapter_10",
+      "sequence": 10,
+      "titleKey": "chapterTitle.chapter_10",
+      "regionKey": "region.chapter_10",
+      "regionTheme": "measurement_workshop",
+      "prerequisiteChapterIds": [
+        "chapter_09"
+      ],
+      "skillIds": [
+        "MEA.LENGTH",
+        "MEA.MASS",
+        "MEA.CAPACITY",
+        "MEA.CONVERSION",
+        "MEA.WORD_PROBLEMS"
+      ],
+      "lessonIds": [
+        "lesson_10_01",
+        "lesson_10_02",
+        "lesson_10_03",
+        "lesson_10_04",
+        "lesson_10_05",
+        "lesson_10_06"
+      ],
+      "assessmentId": "assessment_chapter_10",
+      "playable": true,
+      "contentVersion": "2026.1.1"
+    },
+    {
+      "id": "chapter_11",
+      "sequence": 11,
+      "titleKey": "chapterTitle.chapter_11",
+      "regionKey": "region.chapter_11",
+      "regionTheme": "time_city",
+      "prerequisiteChapterIds": [
+        "chapter_10"
+      ],
+      "skillIds": [
+        "TIME.READ_CLOCK",
+        "TIME.AM_PM",
+        "TIME.DURATION",
+        "TIME.CALENDAR",
+        "TIME.WORD_PROBLEMS"
+      ],
+      "lessonIds": [
+        "lesson_11_01",
+        "lesson_11_02",
+        "lesson_11_03",
+        "lesson_11_04",
+        "lesson_11_05",
+        "lesson_11_06"
+      ],
+      "assessmentId": "assessment_chapter_11",
+      "playable": true,
+      "contentVersion": "2026.1.1"
+    },
+    {
+      "id": "chapter_12",
+      "sequence": 12,
+      "titleKey": "chapterTitle.chapter_12",
+      "regionKey": "region.chapter_12",
+      "regionTheme": "data_garden",
+      "prerequisiteChapterIds": [
+        "chapter_11"
+      ],
+      "skillIds": [
+        "DATA.COLLECT",
+        "DATA.TALLY",
+        "DATA.TABLES",
+        "DATA.INTERPRET"
+      ],
+      "lessonIds": [
+        "lesson_12_01",
+        "lesson_12_02",
+        "lesson_12_03",
+        "lesson_12_04",
+        "lesson_12_05"
+      ],
+      "assessmentId": "assessment_chapter_12",
+      "playable": true,
+      "contentVersion": "2026.1.1"
+    },
+    {
+      "id": "chapter_13",
+      "sequence": 13,
+      "titleKey": "chapterTitle.chapter_13",
+      "regionKey": "region.chapter_13",
+      "regionTheme": "angle_laboratory",
+      "prerequisiteChapterIds": [
+        "chapter_12"
+      ],
+      "skillIds": [
+        "GEO.LINES",
+        "GEO.RAYS_SEGMENTS",
+        "GEO.ANGLE_IDENTIFY",
+        "GEO.ANGLE_TYPES"
+      ],
+      "lessonIds": [
+        "lesson_13_01",
+        "lesson_13_02",
+        "lesson_13_03",
+        "lesson_13_04",
+        "lesson_13_05"
+      ],
+      "assessmentId": "assessment_chapter_13",
+      "playable": true,
+      "contentVersion": "2026.1.1"
+    },
+    {
+      "id": "chapter_14",
+      "sequence": 14,
+      "titleKey": "chapterTitle.chapter_14",
+      "regionKey": "region.chapter_14",
+      "regionTheme": "triangle_mountain",
+      "prerequisiteChapterIds": [
+        "chapter_13"
+      ],
+      "skillIds": [
+        "TRI.IDENTIFY",
+        "TRI.SIDES_VERTICES",
+        "TRI.CLASSIFY",
+        "TRI.CONSTRUCT"
+      ],
+      "lessonIds": [
+        "lesson_14_01",
+        "lesson_14_02",
+        "lesson_14_03",
+        "lesson_14_04",
+        "lesson_14_05"
+      ],
+      "assessmentId": "assessment_chapter_14",
+      "playable": true,
+      "contentVersion": "2026.1.1"
+    }
+  ]
+}

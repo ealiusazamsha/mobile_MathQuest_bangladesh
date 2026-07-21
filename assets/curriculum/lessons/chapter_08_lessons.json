@@ -1,0 +1,144 @@
+{
+  "contentVersion": "2026.1.1",
+  "chapterId": "chapter_08",
+  "lessons": [
+    {
+      "id": "lesson_08_01",
+      "sequence": 1,
+      "skillIds": ["FRAC.EQUAL_PARTS"],
+      "title": {
+        "en": "Equal Slices of the Island",
+        "bn": "দ্বীপের সমান টুকরো"
+      },
+      "story": {
+        "en": "Welcome to Fraction Islands! Boat cooks cut sandesh bars and rotis into equal slices before sharing. Count how many equal parts make one whole.",
+        "bn": "ভগ্নাংশ দ্বীপপুঞ্জে স্বাগতম! নৌকার রাঁধুনিরা ভাগ করার আগে সন্দেশের দণ্ড ও রুটি সমান টুকরোয় কাটে। এক সম্পূর্ণ কতটি সমান ভাগে হয় তা গোনো।"
+      },
+      "concept": {
+        "en": "A fraction needs equal parts. The denominator tells how many equal parts make the whole. Count every slice in the model.",
+        "bn": "ভগ্নাংশে ভাগগুলো সমান হতে হয়। হর বলে এক সম্পূর্ণ কতটি সমান ভাগে ভাগ। মডেলের প্রতিটি টুকরো গোনো।"
+      },
+      "activityType": "fraction_model",
+      "generatorId": "FRAC.EQUAL_PARTS",
+      "guidedCount": 2,
+      "practiceCount": 5,
+      "masteryCount": 4
+    },
+    {
+      "id": "lesson_08_02",
+      "sequence": 2,
+      "skillIds": ["FRAC.REPRESENT"],
+      "title": {
+        "en": "Naming the Shaded Share",
+        "bn": "ছায়াযুক্ত অংশের নাম"
+      },
+      "story": {
+        "en": "On market day the island bakers shade pieces of pie and chocolate to show a share. Read the picture as a fraction: shaded parts over all equal parts.",
+        "bn": "হাটবারে দ্বীপের বেকাররা পাই ও চকলেটের টুকরো ছায়া দিয়ে একটি অংশ দেখায়। ছবিটিকে ভগ্নাংশ হিসেবে পড়ো: ছায়াযুক্ত ভাগ / মোট সমান ভাগ।"
+      },
+      "concept": {
+        "en": "The numerator counts shaded equal parts. The denominator counts all equal parts. Together they write the fraction a/b.",
+        "bn": "লব ছায়াযুক্ত সমান ভাগ গোনে। হর সব সমান ভাগ গোনে। একসাথে ভগ্নাংশ a/b লেখা হয়।"
+      },
+      "activityType": "fraction_model",
+      "generatorId": "FRAC.REPRESENT",
+      "guidedCount": 2,
+      "practiceCount": 5,
+      "masteryCount": 4
+    },
+    {
+      "id": "lesson_08_03",
+      "sequence": 3,
+      "skillIds": ["FRAC.COMPARE"],
+      "title": {
+        "en": "Which Share Is Larger?",
+        "bn": "কোন অংশ বড়?"
+      },
+      "story": {
+        "en": "Two friends compare shares of the same roti or unit slices of different sizes. Choose <, >, or = to tell which fraction is larger.",
+        "bn": "দুই বন্ধু একই রুটির অংশ বা ভিন্ন আকারের একক টুকরো তুলনা করে। কোন ভগ্নাংশ বড় বলতে <, > বা = বেছে নাও।"
+      },
+      "concept": {
+        "en": "With the same denominator, the larger numerator is larger. For unit fractions 1/n, a larger denominator means a smaller piece.",
+        "bn": "হর একই হলে বড় লব মানে বড় ভগ্নাংশ। একক ভগ্নাংশ ১/n-এ বড় হর মানে ছোট টুকরো।"
+      },
+      "activityType": "choose_comparison",
+      "generatorId": "FRAC.COMPARE",
+      "guidedCount": 2,
+      "practiceCount": 5,
+      "masteryCount": 4
+    },
+    {
+      "id": "lesson_08_04",
+      "sequence": 4,
+      "skillIds": ["FRAC.EQUIVALENT"],
+      "title": {
+        "en": "Same Share, New Name",
+        "bn": "একই অংশ, নতুন নাম"
+      },
+      "story": {
+        "en": "Ferry tickets can be written in more than one way: 1/2 of a ride is the same as 2/4. Find the matching equivalent fraction.",
+        "bn": "ফেরির টিকিট একাধিকভাবে লেখা যায়: যাত্রার ১/২ আর ২/৪ একই। মিল রাখা সমতুল্য ভগ্নাংশ খুঁজে নাও।"
+      },
+      "concept": {
+        "en": "Equivalent fractions name the same amount. Multiply or divide the numerator and denominator by the same whole number.",
+        "bn": "সমতুল্য ভগ্নাংশ একই পরিমাণ বলে। লব ও হরকে একই পূর্ণসংখ্যা দিয়ে গুণ বা ভাগ করো।"
+      },
+      "activityType": "choose_answer",
+      "generatorId": "FRAC.EQUIVALENT",
+      "guidedCount": 2,
+      "practiceCount": 5,
+      "masteryCount": 4
+    },
+    {
+      "id": "lesson_08_05",
+      "sequence": 5,
+      "skillIds": ["FRAC.ADD_SUB"],
+      "title": {
+        "en": "Joining and Leaving Shares",
+        "bn": "অংশ জোড়া ও বাদ"
+      },
+      "story": {
+        "en": "At the payesh stall and jackfruit cake shop, islanders join shares or give some away. Add or subtract fractions that share the same denominator.",
+        "bn": "পায়েসের দোকান ও কাঁঠালের কেকের দোকানে দ্বীপবাসীরা অংশ জোড়ে বা কিছু দিয়ে দেয়। একই হরের ভগ্নাংশ যোগ বা বিয়োগ করো।"
+      },
+      "concept": {
+        "en": "When denominators match, add or subtract the numerators and keep the denominator the same.",
+        "bn": "হর একই থাকলে লব যোগ বা বিয়োগ করো এবং হর অপরিবর্তিত রাখো।"
+      },
+      "activityType": "choose_answer",
+      "generatorId": "FRAC.ADD_SUB",
+      "guidedCount": 2,
+      "practiceCount": 5,
+      "masteryCount": 4
+    },
+    {
+      "id": "lesson_08_06",
+      "sequence": 6,
+      "skillIds": [
+        "FRAC.EQUAL_PARTS",
+        "FRAC.REPRESENT",
+        "FRAC.COMPARE",
+        "FRAC.EQUIVALENT",
+        "FRAC.ADD_SUB"
+      ],
+      "title": {
+        "en": "Island Guardian Challenge",
+        "bn": "দ্বীপের অভিভাবক চ্যালেঞ্জ"
+      },
+      "story": {
+        "en": "The Guardian of Fraction Islands keeps the eighth crystal shard. Prove you can count equal parts, name shaded shares, compare, find equivalents, and add or subtract same-denominator fractions!",
+        "bn": "ভগ্নাংশ দ্বীপপুঞ্জের অভিভাবকের কাছে অষ্টম স্ফটিক টুকরাটি আছে। সমান ভাগ গোনা, ছায়াযুক্ত অংশের নাম, তুলনা, সমতুল্য খোঁজা আর একই হরে যোগ-বিয়োগ — সব দেখিয়ে নাও!"
+      },
+      "concept": {
+        "en": "This challenge mixes every Fraction Islands skill. Read each prompt, use the model when shown, and check your fraction before you submit.",
+        "bn": "এই চ্যালেঞ্জে দ্বীপের সব দক্ষতা মিশে আছে। প্রতিটি প্রশ্ন পড়ো, মডেল থাকলে ব্যবহার করো, জমা দেওয়ার আগে ভগ্নাংশ মিলিয়ে নাও।"
+      },
+      "activityType": "mixed",
+      "generatorId": "FRAC.GUARDIAN",
+      "guidedCount": 0,
+      "practiceCount": 0,
+      "masteryCount": 10
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+﻿about_legal_runtime_test|PASS|00:52 +3: All tests passed!
+achievements_runtime_test|PASS|00:37 +1: All tests passed!
+all_guardians_runtime_test|PASS|03:21 +14: All tests passed!
+app_flow_test|PASS|00:30 +1: All tests passed!
+audio_lifecycle_runtime_test|PASS|00:20 +1: All tests passed!
+audio_settings_runtime_test|PASS|00:28 +1: All tests passed!
+bangla_full_route_test|FAIL:1|01:49 +3 -2: Some tests failed.
+batch_b_progression_test|PASS|01:07 +4: All tests passed!
+batch_cde_progression_test|FAIL:1|
+bilingual_narration_runtime_test|PASS|00:46 +2: All tests passed!
+chapter_01_04_runtime_test|PASS|01:21 +5: All tests passed!
+chapter_05_07_runtime_test|PASS|01:55 +4: All tests passed!
+chapter_08_10_runtime_test|FAIL:1|02:41 +4 -1: Some tests failed.
+chapter_11_12_runtime_test|PASS|01:50 +3: All tests passed!
+chapter_13_14_runtime_test|PASS|01:21 +3: All tests passed!
+chapter_progression_test|PASS|00:58 +3: All tests passed!
+final_game_completion_test|PASS|01:02 +2: All tests passed!
+persistence_isolation_test|PASS|00:50 +3: All tests passed!
+reduced_motion_runtime_test|FAIL:1|01:34 +2 -1: Some tests failed.
+screenshot_evidence_part2_test|PASS|03:47 +1: All tests passed!
+screenshot_evidence_test|FAIL:1|03:07 +0 -1: Some tests failed.
+story_journal_runtime_test|FAIL:1|00:28 +0 -1: Some tests failed.
+story_progression_runtime_test|FAIL:1|00:28 +0 -1: Some tests failed.
+time_analytics_runtime_test|PASS|00:32 +1: All tests passed!
+timer_runtime_test|FAIL:1|00:50 +0 -1: Some tests failed.
+suites_pass=17 suites_fail=8

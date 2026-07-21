@@ -1,0 +1,475 @@
+{
+  "contentVersion": "2026.1.0",
+  "skills": [
+    {
+      "id": "NUM.SEQUENCE",
+      "chapterId": "chapter_01",
+      "nameKey": "skill.NUM.SEQUENCE",
+      "difficultyLevels": 3,
+      "implemented": true
+    },
+    {
+      "id": "NUM.PRED_SUCC",
+      "chapterId": "chapter_01",
+      "nameKey": "skill.NUM.PRED_SUCC",
+      "difficultyLevels": 3,
+      "implemented": true
+    },
+    {
+      "id": "NUM.ORDER",
+      "chapterId": "chapter_01",
+      "nameKey": "skill.NUM.ORDER",
+      "difficultyLevels": 3,
+      "implemented": true
+    },
+    {
+      "id": "NUM.COMPARE",
+      "chapterId": "chapter_01",
+      "nameKey": "skill.NUM.COMPARE",
+      "difficultyLevels": 3,
+      "implemented": true
+    },
+    {
+      "id": "NUM.EXPANDED",
+      "chapterId": "chapter_01",
+      "nameKey": "skill.NUM.EXPANDED",
+      "difficultyLevels": 3,
+      "implemented": true
+    },
+    {
+      "id": "NUM.FACE_VALUE",
+      "chapterId": "chapter_01",
+      "nameKey": "skill.NUM.FACE_VALUE",
+      "difficultyLevels": 3,
+      "implemented": true
+    },
+    {
+      "id": "NUM.READ_WRITE",
+      "chapterId": "chapter_01",
+      "nameKey": "skill.NUM.READ_WRITE",
+      "difficultyLevels": 3,
+      "implemented": true
+    },
+    {
+      "id": "NUM.PLACE_VALUE",
+      "chapterId": "chapter_01",
+      "nameKey": "skill.NUM.PLACE_VALUE",
+      "difficultyLevels": 3,
+      "implemented": true
+    },
+    {
+      "id": "ADD.VERTICAL",
+      "chapterId": "chapter_02",
+      "nameKey": "skill.ADD.VERTICAL",
+      "difficultyLevels": 3,
+      "implemented": false
+    },
+    {
+      "id": "ADD.CARRYING",
+      "chapterId": "chapter_02",
+      "nameKey": "skill.ADD.CARRYING",
+      "difficultyLevels": 3,
+      "implemented": false
+    },
+    {
+      "id": "SUB.VERTICAL",
+      "chapterId": "chapter_02",
+      "nameKey": "skill.SUB.VERTICAL",
+      "difficultyLevels": 3,
+      "implemented": false
+    },
+    {
+      "id": "SUB.BORROWING",
+      "chapterId": "chapter_02",
+      "nameKey": "skill.SUB.BORROWING",
+      "difficultyLevels": 3,
+      "implemented": false
+    },
+    {
+      "id": "AS.WORD_PROBLEMS",
+      "chapterId": "chapter_02",
+      "nameKey": "skill.AS.WORD_PROBLEMS",
+      "difficultyLevels": 3,
+      "implemented": false
+    },
+    {
+      "id": "MUL.EQUAL_GROUPS",
+      "chapterId": "chapter_03",
+      "nameKey": "skill.MUL.EQUAL_GROUPS",
+      "difficultyLevels": 3,
+      "implemented": false
+    },
+    {
+      "id": "MUL.ARRAYS",
+      "chapterId": "chapter_03",
+      "nameKey": "skill.MUL.ARRAYS",
+      "difficultyLevels": 3,
+      "implemented": false
+    },
+    {
+      "id": "MUL.FACTS",
+      "chapterId": "chapter_03",
+      "nameKey": "skill.MUL.FACTS",
+      "difficultyLevels": 3,
+      "implemented": false
+    },
+    {
+      "id": "MUL.MULTI_DIGIT",
+      "chapterId": "chapter_03",
+      "nameKey": "skill.MUL.MULTI_DIGIT",
+      "difficultyLevels": 3,
+      "implemented": false
+    },
+    {
+      "id": "MUL.WORD_PROBLEMS",
+      "chapterId": "chapter_03",
+      "nameKey": "skill.MUL.WORD_PROBLEMS",
+      "difficultyLevels": 3,
+      "implemented": false
+    },
+    {
+      "id": "DIV.SHARING",
+      "chapterId": "chapter_04",
+      "nameKey": "skill.DIV.SHARING",
+      "difficultyLevels": 3,
+      "implemented": false
+    },
+    {
+      "id": "DIV.GROUPING",
+      "chapterId": "chapter_04",
+      "nameKey": "skill.DIV.GROUPING",
+      "difficultyLevels": 3,
+      "implemented": false
+    },
+    {
+      "id": "DIV.REMAINDER",
+      "chapterId": "chapter_04",
+      "nameKey": "skill.DIV.REMAINDER",
+      "difficultyLevels": 3,
+      "implemented": false
+    },
+    {
+      "id": "DIV.LONG",
+      "chapterId": "chapter_04",
+      "nameKey": "skill.DIV.LONG",
+      "difficultyLevels": 3,
+      "implemented": false
+    },
+    {
+      "id": "DIV.WORD_PROBLEMS",
+      "chapterId": "chapter_04",
+      "nameKey": "skill.DIV.WORD_PROBLEMS",
+      "difficultyLevels": 3,
+      "implemented": false
+    },
+    {
+      "id": "OPS.SELECT_OPERATION",
+      "chapterId": "chapter_05",
+      "nameKey": "skill.OPS.SELECT_OPERATION",
+      "difficultyLevels": 3,
+      "implemented": false
+    },
+    {
+      "id": "OPS.ONE_STEP",
+      "chapterId": "chapter_05",
+      "nameKey": "skill.OPS.ONE_STEP",
+      "difficultyLevels": 3,
+      "implemented": false
+    },
+    {
+      "id": "OPS.MULTI_STEP",
+      "chapterId": "chapter_05",
+      "nameKey": "skill.OPS.MULTI_STEP",
+      "difficultyLevels": 3,
+      "implemented": false
+    },
+    {
+      "id": "OPS.REASONABLENESS",
+      "chapterId": "chapter_05",
+      "nameKey": "skill.OPS.REASONABLENESS",
+      "difficultyLevels": 3,
+      "implemented": false
+    },
+    {
+      "id": "SYM.OPERATIONS",
+      "chapterId": "chapter_06",
+      "nameKey": "skill.SYM.OPERATIONS",
+      "difficultyLevels": 3,
+      "implemented": false
+    },
+    {
+      "id": "SYM.COMPARISON",
+      "chapterId": "chapter_06",
+      "nameKey": "skill.SYM.COMPARISON",
+      "difficultyLevels": 3,
+      "implemented": false
+    },
+    {
+      "id": "SYM.BRACKETS",
+      "chapterId": "chapter_06",
+      "nameKey": "skill.SYM.BRACKETS",
+      "difficultyLevels": 3,
+      "implemented": false
+    },
+    {
+      "id": "SYM.SENTENCES",
+      "chapterId": "chapter_06",
+      "nameKey": "skill.SYM.SENTENCES",
+      "difficultyLevels": 3,
+      "implemented": false
+    },
+    {
+      "id": "FAC.MULTIPLES",
+      "chapterId": "chapter_07",
+      "nameKey": "skill.FAC.MULTIPLES",
+      "difficultyLevels": 3,
+      "implemented": false
+    },
+    {
+      "id": "FAC.FACTORS",
+      "chapterId": "chapter_07",
+      "nameKey": "skill.FAC.FACTORS",
+      "difficultyLevels": 3,
+      "implemented": false
+    },
+    {
+      "id": "FAC.FACTOR_PAIRS",
+      "chapterId": "chapter_07",
+      "nameKey": "skill.FAC.FACTOR_PAIRS",
+      "difficultyLevels": 3,
+      "implemented": false
+    },
+    {
+      "id": "FAC.COMMON",
+      "chapterId": "chapter_07",
+      "nameKey": "skill.FAC.COMMON",
+      "difficultyLevels": 3,
+      "implemented": false
+    },
+    {
+      "id": "FRAC.EQUAL_PARTS",
+      "chapterId": "chapter_08",
+      "nameKey": "skill.FRAC.EQUAL_PARTS",
+      "difficultyLevels": 3,
+      "implemented": false
+    },
+    {
+      "id": "FRAC.REPRESENT",
+      "chapterId": "chapter_08",
+      "nameKey": "skill.FRAC.REPRESENT",
+      "difficultyLevels": 3,
+      "implemented": false
+    },
+    {
+      "id": "FRAC.COMPARE",
+      "chapterId": "chapter_08",
+      "nameKey": "skill.FRAC.COMPARE",
+      "difficultyLevels": 3,
+      "implemented": false
+    },
+    {
+      "id": "FRAC.EQUIVALENT",
+      "chapterId": "chapter_08",
+      "nameKey": "skill.FRAC.EQUIVALENT",
+      "difficultyLevels": 3,
+      "implemented": false
+    },
+    {
+      "id": "FRAC.ADD_SUB",
+      "chapterId": "chapter_08",
+      "nameKey": "skill.FRAC.ADD_SUB",
+      "difficultyLevels": 3,
+      "implemented": false
+    },
+    {
+      "id": "DEC.NOTATION",
+      "chapterId": "chapter_09",
+      "nameKey": "skill.DEC.NOTATION",
+      "difficultyLevels": 3,
+      "implemented": true
+    },
+    {
+      "id": "DEC.TENTHS_HUNDREDTHS",
+      "chapterId": "chapter_09",
+      "nameKey": "skill.DEC.TENTHS_HUNDREDTHS",
+      "difficultyLevels": 3,
+      "implemented": true
+    },
+    {
+      "id": "DEC.COMPARE",
+      "chapterId": "chapter_09",
+      "nameKey": "skill.DEC.COMPARE",
+      "difficultyLevels": 3,
+      "implemented": true
+    },
+    {
+      "id": "DEC.ADD_SUB",
+      "chapterId": "chapter_09",
+      "nameKey": "skill.DEC.ADD_SUB",
+      "difficultyLevels": 3,
+      "implemented": true
+    },
+    {
+      "id": "DEC.MONEY",
+      "chapterId": "chapter_09",
+      "nameKey": "skill.DEC.MONEY",
+      "difficultyLevels": 3,
+      "implemented": true
+    },
+    {
+      "id": "MEA.LENGTH",
+      "chapterId": "chapter_10",
+      "nameKey": "skill.MEA.LENGTH",
+      "difficultyLevels": 3,
+      "implemented": true
+    },
+    {
+      "id": "MEA.MASS",
+      "chapterId": "chapter_10",
+      "nameKey": "skill.MEA.MASS",
+      "difficultyLevels": 3,
+      "implemented": true
+    },
+    {
+      "id": "MEA.CAPACITY",
+      "chapterId": "chapter_10",
+      "nameKey": "skill.MEA.CAPACITY",
+      "difficultyLevels": 3,
+      "implemented": true
+    },
+    {
+      "id": "MEA.CONVERSION",
+      "chapterId": "chapter_10",
+      "nameKey": "skill.MEA.CONVERSION",
+      "difficultyLevels": 3,
+      "implemented": true
+    },
+    {
+      "id": "MEA.WORD_PROBLEMS",
+      "chapterId": "chapter_10",
+      "nameKey": "skill.MEA.WORD_PROBLEMS",
+      "difficultyLevels": 3,
+      "implemented": true
+    },
+
+    {
+      "id": "TIME.READ_CLOCK",
+      "chapterId": "chapter_11",
+      "nameKey": "skill.TIME.READ_CLOCK",
+      "difficultyLevels": 3,
+      "implemented": true
+    },
+    {
+      "id": "TIME.AM_PM",
+      "chapterId": "chapter_11",
+      "nameKey": "skill.TIME.AM_PM",
+      "difficultyLevels": 3,
+      "implemented": true
+    },
+    {
+      "id": "TIME.DURATION",
+      "chapterId": "chapter_11",
+      "nameKey": "skill.TIME.DURATION",
+      "difficultyLevels": 3,
+      "implemented": true
+    },
+    {
+      "id": "TIME.CALENDAR",
+      "chapterId": "chapter_11",
+      "nameKey": "skill.TIME.CALENDAR",
+      "difficultyLevels": 3,
+      "implemented": true
+    },
+    {
+      "id": "TIME.WORD_PROBLEMS",
+      "chapterId": "chapter_11",
+      "nameKey": "skill.TIME.WORD_PROBLEMS",
+      "difficultyLevels": 3,
+      "implemented": true
+    },
+    {
+      "id": "DATA.COLLECT",
+      "chapterId": "chapter_12",
+      "nameKey": "skill.DATA.COLLECT",
+      "difficultyLevels": 3,
+      "implemented": true
+    },
+    {
+      "id": "DATA.TALLY",
+      "chapterId": "chapter_12",
+      "nameKey": "skill.DATA.TALLY",
+      "difficultyLevels": 3,
+      "implemented": true
+    },
+    {
+      "id": "DATA.TABLES",
+      "chapterId": "chapter_12",
+      "nameKey": "skill.DATA.TABLES",
+      "difficultyLevels": 3,
+      "implemented": true
+    },
+    {
+      "id": "DATA.INTERPRET",
+      "chapterId": "chapter_12",
+      "nameKey": "skill.DATA.INTERPRET",
+      "difficultyLevels": 3,
+      "implemented": true
+    },
+    {
+      "id": "GEO.LINES",
+      "chapterId": "chapter_13",
+      "nameKey": "skill.GEO.LINES",
+      "difficultyLevels": 3,
+      "implemented": true
+    },
+    {
+      "id": "GEO.RAYS_SEGMENTS",
+      "chapterId": "chapter_13",
+      "nameKey": "skill.GEO.RAYS_SEGMENTS",
+      "difficultyLevels": 3,
+      "implemented": true
+    },
+    {
+      "id": "GEO.ANGLE_IDENTIFY",
+      "chapterId": "chapter_13",
+      "nameKey": "skill.GEO.ANGLE_IDENTIFY",
+      "difficultyLevels": 3,
+      "implemented": true
+    },
+    {
+      "id": "GEO.ANGLE_TYPES",
+      "chapterId": "chapter_13",
+      "nameKey": "skill.GEO.ANGLE_TYPES",
+      "difficultyLevels": 3,
+      "implemented": true
+    },
+    {
+      "id": "TRI.IDENTIFY",
+      "chapterId": "chapter_14",
+      "nameKey": "skill.TRI.IDENTIFY",
+      "difficultyLevels": 3,
+      "implemented": true
+    },
+    {
+      "id": "TRI.SIDES_VERTICES",
+      "chapterId": "chapter_14",
+      "nameKey": "skill.TRI.SIDES_VERTICES",
+      "difficultyLevels": 3,
+      "implemented": true
+    },
+    {
+      "id": "TRI.CLASSIFY",
+      "chapterId": "chapter_14",
+      "nameKey": "skill.TRI.CLASSIFY",
+      "difficultyLevels": 3,
+      "implemented": true
+    },
+    {
+      "id": "TRI.CONSTRUCT",
+      "chapterId": "chapter_14",
+      "nameKey": "skill.TRI.CONSTRUCT",
+      "difficultyLevels": 3,
+      "implemented": true
+    }
+  ]
+}

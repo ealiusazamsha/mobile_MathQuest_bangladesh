@@ -1,0 +1,120 @@
+{
+  "contentVersion": "2026.1.1",
+  "chapterId": "chapter_03",
+  "lessons": [
+    {
+      "id": "lesson_03_01",
+      "sequence": 1,
+      "skillIds": ["MUL.FACTS"],
+      "title": { "en": "The Forest Drumbeats", "bn": "বনের ঢাকের তাল" },
+      "story": {
+        "en": "The forest drummers beat in steady groups — three beats, then three more, then three more! Learn the multiplication rhythms to join the band.",
+        "bn": "বনের ঢাকিরা সমান তালে বাজায় — তিন বার, আবার তিন বার, আবার তিন বার! দলে যোগ দিতে গুণের তালগুলো শেখো।"
+      },
+      "concept": {
+        "en": "Multiplication is repeated addition. 4 × 3 means 4 + 4 + 4 = 12. Knowing the tables lets you skip the counting.",
+        "bn": "গুণ মানে বারবার যোগ। ৪ × ৩ মানে ৪ + ৪ + ৪ = ১২। নামতা জানা থাকলে গোনা লাগে না।"
+      },
+      "activityType": "numeric_entry",
+      "generatorId": "MUL.FACTS",
+      "guidedCount": 2,
+      "practiceCount": 5,
+      "masteryCount": 4
+    },
+    {
+      "id": "lesson_03_02",
+      "sequence": 2,
+      "skillIds": ["MUL.EQUAL_GROUPS"],
+      "title": { "en": "Baskets of the Orchard", "bn": "বাগানের ঝুড়ি" },
+      "story": {
+        "en": "The orchard keeper packs the same number of fruits into every basket. Help count whole harvests at once instead of one fruit at a time!",
+        "bn": "বাগানের মালী প্রতিটি ঝুড়িতে সমান সংখ্যক ফল ভরে। এক এক করে না গুনে পুরো ফসল একবারে গুনতে সাহায্য করো!"
+      },
+      "concept": {
+        "en": "Equal groups make multiplication: 5 baskets × 6 mangoes each = 30 mangoes. Groups × size = total.",
+        "bn": "সমান দল মানেই গুণ: ৫ ঝুড়ি × প্রতিটিতে ৬টি আম = ৩০টি আম। দল × আকার = মোট।"
+      },
+      "activityType": "numeric_entry",
+      "generatorId": "MUL.EQUAL_GROUPS",
+      "guidedCount": 2,
+      "practiceCount": 5,
+      "masteryCount": 4
+    },
+    {
+      "id": "lesson_03_03",
+      "sequence": 3,
+      "skillIds": ["MUL.ARRAYS"],
+      "title": { "en": "Rows of Seedlings", "bn": "চারার সারি" },
+      "story": {
+        "en": "The foresters plant seedlings in neat rows and columns. Count a whole plantation with one multiplication!",
+        "bn": "বনকর্মীরা সুন্দর সারি ও কলামে চারা লাগায়। একটি মাত্র গুণ দিয়ে পুরো বাগান গুনে ফেলো!"
+      },
+      "concept": {
+        "en": "An array shows rows × columns. 3 rows of 5 seedlings = 3 × 5 = 15. Turning it sideways gives 5 × 3 — the same total!",
+        "bn": "সারিবিন্যাস দেখায় সারি × কলাম। ৫টি করে ৩ সারি চারা = ৩ × ৫ = ১৫। ঘুরিয়ে দিলে ৫ × ৩ — মোট একই!"
+      },
+      "activityType": "numeric_entry",
+      "generatorId": "MUL.ARRAYS",
+      "guidedCount": 2,
+      "practiceCount": 5,
+      "masteryCount": 4
+    },
+    {
+      "id": "lesson_03_04",
+      "sequence": 4,
+      "skillIds": ["MUL.MULTI_DIGIT"],
+      "title": { "en": "The Multiplication Machine", "bn": "গুণের যন্ত্র" },
+      "story": {
+        "en": "Deep in the forest hums an old multiplication machine. Feed it big numbers and it works place by place — ones first, then tens!",
+        "bn": "বনের গভীরে পুরনো একটি গুণের যন্ত্র গুনগুন করে। বড় সংখ্যা দিলে এটি স্থান ধরে ধরে কাজ করে — আগে একক, তারপর দশক!"
+      },
+      "concept": {
+        "en": "To multiply a big number, break it by place value: 34 × 6 = 30 × 6 + 4 × 6 = 180 + 24 = 204. Carry when a product overflows.",
+        "bn": "বড় সংখ্যা গুণ করতে স্থানীয় মানে ভাঙো: ৩৪ × ৬ = ৩০ × ৬ + ৪ × ৬ = ১৮০ + ২৪ = ২০৪। গুণফল উপচে গেলে হাতে রাখো।"
+      },
+      "activityType": "vertical_operation",
+      "generatorId": "MUL.MULTI_DIGIT",
+      "guidedCount": 2,
+      "practiceCount": 5,
+      "masteryCount": 4
+    },
+    {
+      "id": "lesson_03_05",
+      "sequence": 5,
+      "skillIds": ["MUL.WORD_PROBLEMS"],
+      "title": { "en": "The School Shop", "bn": "বিদ্যালয়ের দোকান" },
+      "story": {
+        "en": "The school shop sells notebooks and pencils. When many friends buy the same thing, multiplication finds the total cost fast!",
+        "bn": "বিদ্যালয়ের দোকানে খাতা আর পেনসিল বিক্রি হয়। অনেকে একই জিনিস কিনলে গুণ দিয়েই দ্রুত মোট দাম বের হয়!"
+      },
+      "concept": {
+        "en": "Same amount, many times → multiply. 4 notebooks at 15 taka each: 4 × 15 = 60 taka. Write the number sentence before solving.",
+        "bn": "একই পরিমাণ বারবার → গুণ। ১৫ টাকা দামের ৪টি খাতা: ৪ × ১৫ = ৬০ টাকা। সমাধানের আগে গাণিতিক বাক্যটি লেখো।"
+      },
+      "activityType": "numeric_entry",
+      "generatorId": "MUL.WORD_PROBLEMS",
+      "guidedCount": 2,
+      "practiceCount": 5,
+      "masteryCount": 4
+    },
+    {
+      "id": "lesson_03_06",
+      "sequence": 6,
+      "skillIds": ["MUL.FACTS", "MUL.EQUAL_GROUPS", "MUL.ARRAYS", "MUL.MULTI_DIGIT", "MUL.WORD_PROBLEMS"],
+      "title": { "en": "The Forest Guardian", "bn": "বনের অভিভাবক" },
+      "story": {
+        "en": "The Guardian of Multiplication Forest guards the third crystal shard high in a banyan tree. Show mastery of every multiplication skill to claim it!",
+        "bn": "গুণের বনের অভিভাবক বটগাছের উঁচুতে তৃতীয় স্ফটিক টুকরাটি পাহারা দেয়। সব গুণ-দক্ষতা দেখিয়ে সেটি অর্জন করো!"
+      },
+      "concept": {
+        "en": "This challenge mixes facts, equal groups, arrays, big multiplications and story problems. Take each question calmly and check your work.",
+        "bn": "এই চ্যালেঞ্জে নামতা, সমান দল, সারিবিন্যাস, বড় গুণ আর গল্পের অঙ্ক মিশে আছে। ধীরে ধীরে প্রতিটি প্রশ্ন করো আর হিসাব মিলিয়ে নাও।"
+      },
+      "activityType": "mixed",
+      "generatorId": "MUL.GUARDIAN",
+      "guidedCount": 0,
+      "practiceCount": 0,
+      "masteryCount": 10
+    }
+  ]
+}

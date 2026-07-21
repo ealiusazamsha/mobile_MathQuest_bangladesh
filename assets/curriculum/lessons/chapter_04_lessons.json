@@ -1,0 +1,120 @@
+{
+  "contentVersion": "2026.1.1",
+  "chapterId": "chapter_04",
+  "lessons": [
+    {
+      "id": "lesson_04_01",
+      "sequence": 1,
+      "skillIds": ["DIV.SHARING"],
+      "title": { "en": "Fair Shares at the Harbour", "bn": "বন্দরে সমান ভাগ" },
+      "story": {
+        "en": "A fishing boat returns to Division Harbour with a full catch. The crew shares everything equally — division makes sharing fair!",
+        "bn": "একটি মাছধরা নৌকা ভরা মাছ নিয়ে ভাগ বন্দরে ফিরল। মাঝিরা সব সমান ভাগ করে নেয় — ভাগ অঙ্কই ভাগাভাগি ন্যায্য করে!"
+      },
+      "concept": {
+        "en": "Division shares a total equally. 12 lychees shared among 3 children: 12 ÷ 3 = 4 each, because 3 × 4 = 12.",
+        "bn": "ভাগ একটি মোটকে সমান ভাগ করে। ৩ জন শিশুর মধ্যে ১২টি লিচু: ১২ ÷ ৩ = প্রত্যেকে ৪টি, কারণ ৩ × ৪ = ১২।"
+      },
+      "activityType": "numeric_entry",
+      "generatorId": "DIV.SHARING",
+      "guidedCount": 2,
+      "practiceCount": 5,
+      "masteryCount": 4
+    },
+    {
+      "id": "lesson_04_02",
+      "sequence": 2,
+      "skillIds": ["DIV.GROUPING"],
+      "title": { "en": "Loading the Cargo Boats", "bn": "মালবাহী নৌকা বোঝাই" },
+      "story": {
+        "en": "Each boat carries the same load. How many trips will move the whole cargo? Grouping is division too!",
+        "bn": "প্রতিটি নৌকা সমান বোঝা নেয়। পুরো মাল নিতে কতবার যেতে হবে? দলে ভাগ করাও ভাগ অঙ্ক!"
+      },
+      "concept": {
+        "en": "Division also counts equal groups: how many 4s are in 20? 20 ÷ 4 = 5 groups. Sharing asks 'how many each?'; grouping asks 'how many groups?'",
+        "bn": "ভাগ সমান দলও গোনে: ২০-এর মধ্যে ৪ কতবার? ২০ ÷ ৪ = ৫ দল। ভাগাভাগি জানতে চায় 'প্রত্যেকে কত?'; দল গোনা জানতে চায় 'কত দল?'"
+      },
+      "activityType": "numeric_entry",
+      "generatorId": "DIV.GROUPING",
+      "guidedCount": 2,
+      "practiceCount": 5,
+      "masteryCount": 4
+    },
+    {
+      "id": "lesson_04_03",
+      "sequence": 3,
+      "skillIds": ["DIV.REMAINDER"],
+      "title": { "en": "The Leftover Crates", "bn": "বাড়তি বাক্স" },
+      "story": {
+        "en": "Sometimes the cargo does not divide evenly and a few crates stay on the dock. The leftover is called the remainder!",
+        "bn": "কখনো মাল সমান ভাগ হয় না, কয়েকটি বাক্স ঘাটে থেকে যায়। এই বাড়তিটুকুর নাম ভাগশেষ!"
+      },
+      "concept": {
+        "en": "14 ÷ 4: four goes in 3 times (12) and 2 are left. Quotient 3, remainder 2. The remainder is always smaller than the divisor.",
+        "bn": "১৪ ÷ ৪: চার যায় ৩ বার (১২), বাকি থাকে ২। ভাগফল ৩, ভাগশেষ ২। ভাগশেষ সবসময় ভাজকের চেয়ে ছোট।"
+      },
+      "activityType": "choose_answer",
+      "generatorId": "DIV.REMAINDER",
+      "guidedCount": 2,
+      "practiceCount": 5,
+      "masteryCount": 4
+    },
+    {
+      "id": "lesson_04_04",
+      "sequence": 4,
+      "skillIds": ["DIV.LONG"],
+      "title": { "en": "The Harbour Crane", "bn": "বন্দরের ক্রেন" },
+      "story": {
+        "en": "The great harbour crane lifts huge loads piece by piece. Long division works the same way — digit by digit from the left!",
+        "bn": "বন্দরের বিশাল ক্রেন ভারী বোঝা টুকরো টুকরো করে তোলে। দীর্ঘ ভাগও তাই — বাম দিক থেকে অঙ্ক ধরে ধরে!"
+      },
+      "concept": {
+        "en": "For 96 ÷ 4: divide the tens (9 ÷ 4 = 2, remainder 1), bring down the 6 to make 16, then 16 ÷ 4 = 4. Answer: 24.",
+        "bn": "৯৬ ÷ ৪: আগে দশক (৯ ÷ ৪ = ২, বাকি ১), ৬ নামিয়ে হয় ১৬, তারপর ১৬ ÷ ৪ = ৪। উত্তর: ২৪।"
+      },
+      "activityType": "vertical_operation",
+      "generatorId": "DIV.LONG",
+      "guidedCount": 2,
+      "practiceCount": 5,
+      "masteryCount": 4
+    },
+    {
+      "id": "lesson_04_05",
+      "sequence": 5,
+      "skillIds": ["DIV.WORD_PROBLEMS"],
+      "title": { "en": "Stories from the Dock", "bn": "ঘাটের গল্প" },
+      "story": {
+        "en": "Dockworkers love telling stories about sharing cargo. Listen carefully — the words tell you when to divide!",
+        "bn": "ঘাটের শ্রমিকরা মাল ভাগাভাগির গল্প বলতে ভালোবাসে। মন দিয়ে শোনো — কথাগুলোই বলে দেবে কখন ভাগ করতে হবে!"
+      },
+      "concept": {
+        "en": "'Share equally', 'each' and 'per' point to division. Write the sentence, divide, then check with multiplication.",
+        "bn": "'সমান ভাগ', 'প্রত্যেকে', 'প্রতি' — এই কথাগুলো ভাগ বোঝায়। বাক্য লেখো, ভাগ করো, তারপর গুণ দিয়ে যাচাই করো।"
+      },
+      "activityType": "numeric_entry",
+      "generatorId": "DIV.WORD_PROBLEMS",
+      "guidedCount": 2,
+      "practiceCount": 5,
+      "masteryCount": 4
+    },
+    {
+      "id": "lesson_04_06",
+      "sequence": 6,
+      "skillIds": ["DIV.SHARING", "DIV.GROUPING", "DIV.REMAINDER", "DIV.LONG", "DIV.WORD_PROBLEMS"],
+      "title": { "en": "The Harbour Guardian", "bn": "বন্দরের অভিভাবক" },
+      "story": {
+        "en": "The Guardian of Division Harbour holds the fourth crystal shard in the lighthouse. Prove your division mastery to light the lamp and claim it!",
+        "bn": "ভাগ বন্দরের অভিভাবক বাতিঘরে চতুর্থ স্ফটিক টুকরাটি রেখেছে। ভাগের দক্ষতা প্রমাণ করে বাতি জ্বালাও আর টুকরাটি জিতে নাও!"
+      },
+      "concept": {
+        "en": "This challenge mixes sharing, grouping, remainders, long division and story problems. Remember: multiplication is your checking tool.",
+        "bn": "এই চ্যালেঞ্জে ভাগাভাগি, দল গোনা, ভাগশেষ, দীর্ঘ ভাগ আর গল্পের অঙ্ক মিশে আছে। মনে রেখো: গুণই তোমার যাচাইয়ের হাতিয়ার।"
+      },
+      "activityType": "mixed",
+      "generatorId": "DIV.GUARDIAN",
+      "guidedCount": 0,
+      "practiceCount": 0,
+      "masteryCount": 10
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "contentVersion": "2026.1.1",
+  "chapterId": "chapter_13",
+  "lessons": [
+    {
+      "id": "lesson_13_01",
+      "sequence": 1,
+      "skillIds": ["GEO.LINES"],
+      "title": { "en": "Rails and Roads", "bn": "রেল ও রাস্তা" },
+      "story": {
+        "en": "Welcome to Angle Laboratory! Parallel rails, crossing roads, straight edges and curved rims wait to be named.",
+        "bn": "কোণ গবেষণাগারে স্বাগতম! সমান্তরাল রেল, ছেদক রাস্তা, সরল ধার ও বক্র কিনারা নামের অপেক্ষায়।"
+      },
+      "concept": {
+        "en": "Parallel lines never meet. Intersecting lines cross. Paths may be straight or curved.",
+        "bn": "সমান্তরাল রেখা মিলে না। ছেদক রেখা কাটে। পথ সরল বা বক্র হতে পারে।"
+      },
+      "activityType": "choose_answer",
+      "generatorId": "GEO.LINES",
+      "guidedCount": 2,
+      "practiceCount": 5,
+      "masteryCount": 4
+    },
+    {
+      "id": "lesson_13_02",
+      "sequence": 2,
+      "skillIds": ["GEO.RAYS_SEGMENTS"],
+      "title": { "en": "Rays and Segments", "bn": "রশ্মি ও রেখাংশ" },
+      "story": {
+        "en": "Beams of light and measured sticks teach the difference between a ray, a segment and a full line.",
+        "bn": "আলোর রশ্মি ও মাপা লাঠি শেখায় রশ্মি, রেখাংশ ও পূর্ণ রেখার পার্থক্য।"
+      },
+      "concept": {
+        "en": "A line has no endpoints. A ray has one. A line segment has two.",
+        "bn": "রেখার কোনো প্রান্তবিন্দু নেই। রশ্মির একটি। রেখাংশের দুটি।"
+      },
+      "activityType": "choose_answer",
+      "generatorId": "GEO.RAYS_SEGMENTS",
+      "guidedCount": 2,
+      "practiceCount": 5,
+      "masteryCount": 4
+    },
+    {
+      "id": "lesson_13_03",
+      "sequence": 3,
+      "skillIds": ["GEO.ANGLE_IDENTIFY"],
+      "title": { "en": "Naming Angles", "bn": "কোণের নাম" },
+      "story": {
+        "en": "Two arms meet at a vertex. Learn to name the angle and count its parts.",
+        "bn": "দুটি বাহু একটি শীর্ষবিন্দুতে মিলে। কোণের নাম ও অংশ গোনা শেখো।"
+      },
+      "concept": {
+        "en": "An angle has 2 arms and 1 vertex. In ∠ABC the middle letter is the vertex.",
+        "bn": "একটি কোণের ২ বাহু ও ১ শীর্ষবিন্দু। ∠ABC-তে মাঝের অক্ষর শীর্ষবিন্দু।"
+      },
+      "activityType": "choose_answer",
+      "generatorId": "GEO.ANGLE_IDENTIFY",
+      "guidedCount": 2,
+      "practiceCount": 5,
+      "masteryCount": 4
+    },
+    {
+      "id": "lesson_13_04",
+      "sequence": 4,
+      "skillIds": ["GEO.ANGLE_TYPES"],
+      "title": { "en": "Types of Angles", "bn": "কোণের ধরন" },
+      "story": {
+        "en": "Lab protractors show 30°, 90°, 120° and 180°. Sort them into acute, right, obtuse or straight.",
+        "bn": "ল্যাবের চাঁদা ৩০°, ৯০°, ১২০° ও ১৮০° দেখায়। সূক্ষ্ম, সমকোণ, স্থূল বা সরলকোণে ভাগ করো।"
+      },
+      "concept": {
+        "en": "Acute < 90°, right = 90°, obtuse between 90° and 180°, straight = 180°.",
+        "bn": "সূক্ষ্ম < ৯০°, সমকোণ = ৯০°, স্থূল ৯০° ও ১৮০°-এর মাঝে, সরলকোণ = ১৮০°।"
+      },
+      "activityType": "choose_answer",
+      "generatorId": "GEO.ANGLE_TYPES",
+      "guidedCount": 2,
+      "practiceCount": 5,
+      "masteryCount": 4
+    },
+    {
+      "id": "lesson_13_05",
+      "sequence": 5,
+      "skillIds": [
+        "GEO.LINES",
+        "GEO.RAYS_SEGMENTS",
+        "GEO.ANGLE_IDENTIFY",
+        "GEO.ANGLE_TYPES"
+      ],
+      "title": { "en": "Guardian Challenge", "bn": "অভিভাবক চ্যালেঞ্জ" },
+      "story": {
+        "en": "The Angle Laboratory guardian mixes lines, rays, angle names and angle types. Think before you tap!",
+        "bn": "কোণ গবেষণাগারের অভিভাবক রেখা, রশ্মি, কোণের নাম ও ধরন মিশিয়ে দেন। ট্যাপের আগে ভাবো!"
+      },
+      "concept": {
+        "en": "Match each clue to a definition: endpoints, vertex letter, or degree size.",
+        "bn": "প্রতিটি সূত্র সংজ্ঞার সাথে মিলিয়ে নাও: প্রান্তবিন্দু, শীর্ষ অক্ষর, বা ডিগ্রির মাপ।"
+      },
+      "activityType": "mixed",
+      "generatorId": "GEO.GUARDIAN",
+      "guidedCount": 0,
+      "practiceCount": 0,
+      "masteryCount": 10
+    }
+  ]
+}

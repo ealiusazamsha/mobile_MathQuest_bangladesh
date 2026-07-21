@@ -1,0 +1,51 @@
+TEST_EXIT=1
+PNG_COUNT=24
+CAPTURED 01-splash 59658
+CAPTURED 02-language-bangla 59658
+CAPTURED 03-language-english 59658
+CAPTURED 07-tutorial 113526
+CAPTURED 05-profile-creation 90391
+CAPTURED 06-avatar-selection 90391
+CAPTURED 04-profile-selection 79440
+CAPTURED 08-student-home 124839
+CAPTURED 09-world-map-start 181080
+CAPTURED 10-world-map-progress 181895
+CAPTURED 13-available-chapter 181895
+CAPTURED 12-locked-chapter 164268
+CAPTURED 15-lesson-introduction 97803
+CAPTURED 16-guided-example 97803
+CAPTURED 27-hint-level-1 97803
+CAPTURED 28-hint-level-2 97803
+CAPTURED 29-hint-level-3 97803
+CAPTURED 17-numeric-entry 87621
+CAPTURED 34-guardian 86800
+CAPTURED 35-chapter-completion 86800
+CAPTURED 36-achievements 209788
+CAPTURED 37-settings 136187
+CAPTURED 40-reduced-motion 136187
+CAPTURED 38-about-legal 285593
+WATCHER_STOP
+01-splash.png 59658
+02-language-bangla.png 59658
+03-language-english.png 59658
+04-profile-selection.png 79440
+05-profile-creation.png 90391
+06-avatar-selection.png 90391
+07-tutorial.png 113526
+08-student-home.png 124839
+09-world-map-start.png 181080
+10-world-map-progress.png 181895
+12-locked-chapter.png 164268
+13-available-chapter.png 181895
+15-lesson-introduction.png 97803
+16-guided-example.png 97803
+17-numeric-entry.png 87621
+27-hint-level-1.png 97803
+28-hint-level-2.png 97803
+29-hint-level-3.png 97803
+34-guardian.png 86800
+35-chapter-completion.png 86800
+36-achievements.png 209788
+37-settings.png 136187
+38-about-legal.png 285593
+40-reduced-motion.png 136187

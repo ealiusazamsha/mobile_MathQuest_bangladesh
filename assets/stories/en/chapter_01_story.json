@@ -1,0 +1,37 @@
+﻿{
+  "chapterId": 1,
+  "segments": [
+    {
+      "id": "chapter-01-opening",
+      "trigger": "chapter_opened",
+      "speaker": "guide",
+      "text": "Nodi welcomes you. In Number Valley the towers lean until digits find their true places. Today we explore place value and large numbers.",
+      "audioAsset": "audio/voice/en/ch01_opening.wav",
+      "captionRequired": true
+    },
+    {
+      "id": "chapter-01-lesson",
+      "trigger": "lesson_opened",
+      "speaker": "guide",
+      "text": "Take a calm breath. Use what you know about place value and large numbers to help the kingdom.",
+      "audioAsset": "audio/voice/en/welcome.wav",
+      "captionRequired": true
+    },
+    {
+      "id": "chapter-01-guardian",
+      "trigger": "guardian_opened",
+      "speaker": "guide",
+      "text": "A Guardian guards this crystal shard. Show your place value and large numbers skills with patience.",
+      "audioAsset": "audio/voice/en/guardian.wav",
+      "captionRequired": true
+    },
+    {
+      "id": "chapter-01-complete",
+      "trigger": "chapter_completed",
+      "speaker": "guide",
+      "text": "The shard shines! You completed the place value and large numbers chapter. Onward, brave learner.",
+      "audioAsset": "audio/voice/en/complete.wav",
+      "captionRequired": true
+    }
+  ]
+}

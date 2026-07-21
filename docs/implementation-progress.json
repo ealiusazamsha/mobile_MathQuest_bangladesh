@@ -1,0 +1,26 @@
+{
+  "updated": "2026-07-21T06:40:00+06:00",
+  "pass": "audio-timer-story",
+  "backup": "E:\\game app\\backups\\mathquest-audio-timer-story-start-20260721-023217",
+  "baseline": {
+    "hostTestsPassed": 319,
+    "androidSuitesPassed": 15,
+    "androidTestsPassed": 62,
+    "version": "0.1.0+1",
+    "signing": "debug"
+  },
+  "after": {
+    "hostTestsPassed": 331,
+    "androidSuitesPassed": 25,
+    "androidTestsPassed": 73,
+    "version": "0.1.0+1",
+    "signing": "debug"
+  },
+  "firstTimerAction": "SectionTimer domain + section_timing_sessions schema v2",
+  "firstAudioAction": "AudioController with audioplayers + flutter_tts",
+  "guideCharacter": {
+    "en": "Nodi",
+    "bn": "নদী"
+  },
+  "status": "complete_pending_owner_qa_and_signing"
+}

@@ -1,0 +1,13 @@
+# Copy to a path OUTSIDE this repository (recommended) or to android/key.properties
+# (android/key.properties is gitignored). Never commit real passwords.
+#
+# Example local path referenced from android/app/build.gradle.kts:
+#   storeFile=C:/Users/YOU/secure/mathquest-upload.jks
+#   storePassword=REPLACE_ME
+#   keyAlias=upload
+#   keyPassword=REPLACE_ME
+
+storePassword=REPLACE_ME
+keyPassword=REPLACE_ME
+keyAlias=upload
+storeFile=C:/path/outside/repo/mathquest-upload.jks

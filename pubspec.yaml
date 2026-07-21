@@ -1,0 +1,64 @@
+name: mathquest_bangladesh
+description: >-
+  MathQuest Bangladesh - a curriculum-aligned mathematics adventure game
+  for Bangladesh NCTB Class Four students. Offline-first, bilingual.
+publish_to: "none"
+version: 0.1.0+1
+
+environment:
+  sdk: ">=3.4.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  # State management (SRS 24.1: Riverpod or equivalent)
+  flutter_riverpod: ^2.6.1
+
+  # Declarative routing (SRS 24.1: GoRouter or equivalent)
+  go_router: ^14.6.2
+
+  # Local SQLite database (SRS 24.1: Drift or equivalent maintained package.
+  # sqflite chosen to avoid build_runner code generation; see docs/assumptions.md)
+  sqflite: ^2.4.1
+  path: ^1.9.0
+  path_provider: ^2.1.5
+
+  # Lightweight settings storage
+  shared_preferences: ^2.3.3
+
+  # Game scenes (SRS 24.1: Flame for real-time interactive scenes)
+  flame: ^1.23.0
+
+  # Centralized audio (music, SFX, optional TTS narration)
+  audioplayers: ^6.1.0
+  flutter_tts: ^4.2.0
+  uuid: ^4.5.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  integration_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  # In-memory sqlite for repository tests on desktop/CI
+  sqflite_common_ffi: ^2.3.4
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/i18n/
+    - assets/curriculum/chapters/
+    - assets/curriculum/skills/
+    - assets/curriculum/lessons/
+    - assets/curriculum/question_templates/
+    - assets/curriculum/timers/
+    - assets/stories/en/
+    - assets/stories/bn/
+    - assets/audio/music/
+    - assets/audio/sfx/
+    - assets/audio/voice/en/
+    - assets/audio/voice/bn/

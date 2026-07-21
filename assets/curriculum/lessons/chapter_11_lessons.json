@@ -1,0 +1,126 @@
+{
+  "contentVersion": "2026.1.1",
+  "chapterId": "chapter_11",
+  "lessons": [
+    {
+      "id": "lesson_11_01",
+      "sequence": 1,
+      "skillIds": ["TIME.READ_CLOCK"],
+      "title": { "en": "City Clocks", "bn": "নগরীর ঘড়ি" },
+      "story": {
+        "en": "Welcome to Time City! Station clocks and school clocks point with hour and minute hands. Read them carefully.",
+        "bn": "সময় নগরীতে স্বাগতম! স্টেশন ও স্কুলের ঘড়িতে ঘণ্টা ও মিনিটের কাঁটা। সাবধানে পড়ো।"
+      },
+      "concept": {
+        "en": "The short hand shows the hour. The long hand shows the minutes.",
+        "bn": "ছোট কাঁটা ঘণ্টা দেখায়। লম্বা কাঁটা মিনিট দেখায়।"
+      },
+      "activityType": "clock_face",
+      "generatorId": "TIME.READ_CLOCK",
+      "guidedCount": 2,
+      "practiceCount": 5,
+      "masteryCount": 4
+    },
+    {
+      "id": "lesson_11_02",
+      "sequence": 2,
+      "skillIds": ["TIME.AM_PM"],
+      "title": { "en": "Morning or Night?", "bn": "সকাল না রাত?" },
+      "story": {
+        "en": "Breakfast, school, and night television happen at different halves of the day. Choose a.m. or p.m.",
+        "bn": "নাস্তা, স্কুল ও রাতের টেলিভিশন দিনের আলাদা ভাগে হয়। a.m. বা p.m. বেছে নাও।"
+      },
+      "concept": {
+        "en": "a.m. is before midday. p.m. is after midday.",
+        "bn": "a.m. মানে দুপুরের আগে। p.m. মানে দুপুরের পরে।"
+      },
+      "activityType": "choose_answer",
+      "generatorId": "TIME.AM_PM",
+      "guidedCount": 2,
+      "practiceCount": 5,
+      "masteryCount": 4
+    },
+    {
+      "id": "lesson_11_03",
+      "sequence": 3,
+      "skillIds": ["TIME.DURATION"],
+      "title": { "en": "How Long?", "bn": "কতক্ষণ?" },
+      "story": {
+        "en": "Buses leave and arrive across Time City. Find how many minutes pass between two clock times.",
+        "bn": "সময় নগরীতে বাস ছাড়ে ও পৌঁছায়। দুটি ঘড়ির সময়ের মধ্যে কত মিনিট গেল খুঁজে নাও।"
+      },
+      "concept": {
+        "en": "Change both times to minutes, then subtract to find the duration.",
+        "bn": "দুটি সময়কে মিনিটে বদলাও, তারপর বিয়োগ করে স্থিতিকাল পাও।"
+      },
+      "activityType": "numeric_entry",
+      "generatorId": "TIME.DURATION",
+      "guidedCount": 2,
+      "practiceCount": 5,
+      "masteryCount": 4
+    },
+    {
+      "id": "lesson_11_04",
+      "sequence": 4,
+      "skillIds": ["TIME.CALENDAR"],
+      "title": { "en": "Calendar Corners", "bn": "ক্যালেন্ডারের কোণা" },
+      "story": {
+        "en": "Weekdays, weeks and months line the walls of Time City. Count days carefully.",
+        "bn": "সময় নগরীর দেয়ালে সপ্তাহের দিন, সপ্তাহ ও মাস। সাবধানে দিন গোনো।"
+      },
+      "concept": {
+        "en": "1 week = 7 days. Some months have 30 days; many have 31.",
+        "bn": "১ সপ্তাহ = ৭ দিন। কিছু মাসে ৩০ দিন; অনেক মাসে ৩১ দিন।"
+      },
+      "activityType": "choose_answer",
+      "generatorId": "TIME.CALENDAR",
+      "guidedCount": 2,
+      "practiceCount": 5,
+      "masteryCount": 4
+    },
+    {
+      "id": "lesson_11_05",
+      "sequence": 5,
+      "skillIds": ["TIME.WORD_PROBLEMS"],
+      "title": { "en": "Time Stories", "bn": "সময়ের গল্প" },
+      "story": {
+        "en": "Study hours, walks to school and cricket matches hide time questions in everyday stories.",
+        "bn": "পড়ার ঘণ্টা, স্কুলে হাঁটা ও ক্রিকেট ম্যাচে প্রতিদিনের গল্পে সময়ের প্রশ্ন লুকায়।"
+      },
+      "concept": {
+        "en": "1 hour = 60 minutes. Add or convert times to answer the story.",
+        "bn": "১ ঘণ্টা = ৬০ মিনিট। গল্পের উত্তরে সময় যোগ বা রূপান্তর করো।"
+      },
+      "activityType": "numeric_entry",
+      "generatorId": "TIME.WORD_PROBLEMS",
+      "guidedCount": 2,
+      "practiceCount": 5,
+      "masteryCount": 4
+    },
+    {
+      "id": "lesson_11_06",
+      "sequence": 6,
+      "skillIds": [
+        "TIME.READ_CLOCK",
+        "TIME.AM_PM",
+        "TIME.DURATION",
+        "TIME.CALENDAR",
+        "TIME.WORD_PROBLEMS"
+      ],
+      "title": { "en": "Guardian Challenge", "bn": "অভিভাবক চ্যালেঞ্জ" },
+      "story": {
+        "en": "The Time City guardian mixes clocks, a.m./p.m., durations, calendars and stories. Stay sharp!",
+        "bn": "সময় নগরীর অভিভাবক ঘড়ি, a.m./p.m., স্থিতিকাল, ক্যালেন্ডার ও গল্প মিশিয়ে দেন। সতর্ক থাকো!"
+      },
+      "concept": {
+        "en": "Keep hour–minute reading, a.m./p.m., and 60 minutes in an hour ready before every answer.",
+        "bn": "প্রতি উত্তরের আগে ঘণ্টা–মিনিট পড়া, a.m./p.m. এবং ১ ঘণ্টায় ৬০ মিনিট মনে রাখো।"
+      },
+      "activityType": "mixed",
+      "generatorId": "TIME.GUARDIAN",
+      "guidedCount": 0,
+      "practiceCount": 0,
+      "masteryCount": 10
+    }
+  ]
+}

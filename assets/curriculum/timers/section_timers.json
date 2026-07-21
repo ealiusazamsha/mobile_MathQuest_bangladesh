@@ -1,0 +1,15 @@
+{
+  "version": "2026.1.0",
+  "defaults": {
+    "guided": { "targetSeconds": 180, "timerMode": "countdown", "allowOvertime": true, "showTimer": true },
+    "practice": { "targetSeconds": 300, "timerMode": "countdown", "allowOvertime": true, "showTimer": true },
+    "mastery": { "targetSeconds": 240, "timerMode": "countdown", "allowOvertime": true, "showTimer": true },
+    "guardian": { "targetSeconds": 420, "timerMode": "countdown", "allowOvertime": true, "showTimer": true }
+  },
+  "sections": [
+    { "sectionId": "lesson_guided", "phase": "guided", "targetSeconds": 180, "timerMode": "countdown", "allowOvertime": true, "showTimer": true },
+    { "sectionId": "lesson_practice", "phase": "practice", "targetSeconds": 300, "timerMode": "countdown", "allowOvertime": true, "showTimer": true },
+    { "sectionId": "lesson_mastery", "phase": "mastery", "targetSeconds": 240, "timerMode": "countdown", "allowOvertime": true, "showTimer": true },
+    { "sectionId": "guardian_assessment", "phase": "guardian", "targetSeconds": 420, "timerMode": "countdown", "allowOvertime": true, "showTimer": true }
+  ]
+}
